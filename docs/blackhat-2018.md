@@ -54,7 +54,7 @@ Tools presented at the Black Hat USA 2018 Arsenal (historical snapshot).
 | Tool | Description | ⭐ | Last commit |
 |---|---|--:|---|
 | [Merlin](https://github.com/Ne0nd0g/merlin) ⚠️ | Cross-platform HTTP/2 C2 server and agent | 5.6k | 2026-10-15 |
-| [RouterSploit](https://github.com/threat9/routersploit) | Exploitation framework for embedded devices | 13.3k | 2026-05-05 |
+| [RouterSploit](https://github.com/threat9/routersploit) | Exploitation framework for embedded devices | 13.4k | 2026-05-05 |
 | [DockerSecurityPlayground](https://github.com/DockerSecurityPlayground/DSP) | Security labs on Docker | 642 | 2026-03-11 |
 | [AVET](https://github.com/govolution/avet) ⚠️ | Antivirus evasion tool | 1.8k | 2025-04-23 |
 
@@ -62,7 +62,7 @@ Tools presented at the Black Hat USA 2018 Arsenal (historical snapshot).
 
 | Tool | Description | ⭐ | Last commit |
 |---|---|--:|---|
-| [JTAGulator](https://github.com/grandideastudio/jtagulator) | Identify on-chip debug interfaces | 824 | 2026-09-02 |
+| [JTAGulator](https://github.com/grandideastudio/jtagulator) | Identify on-chip debug interfaces | 826 | 2026-09-02 |
 | [Walrus](https://github.com/TeamWalrus/Walrus) 🗄️ 💤 | Android app for card-cloning devices | 491 | 2019-06-17 |
 | [Micro-Renovator](https://github.com/syncsrc/MicroRenovator) 💤 | Apply CPU microcode updates from code | 42 | 2018-08-25 |
 | [TumbleRF](https://github.com/riverloopsec/tumblerf) 💤 | RF fuzzing framework | 167 | 2018-03-15 |
@@ -106,7 +106,7 @@ Tools presented at the Black Hat USA 2018 Arsenal (historical snapshot).
 
 | Tool | Description | ⭐ | Last commit |
 |---|---|--:|---|
-| [DejaVu](https://github.com/bhdresh/Dejavu) | Open-source deception framework | 437 | 2025-08-02 |
+| [DejaVu](https://github.com/bhdresh/Dejavu) | Open-source deception framework | 440 | 2025-08-02 |
 | [Chiron-ELK](https://github.com/jzadeh/chiron-elk) 💤 | Home network analytics and ML threat detection | 137 | 2019-03-20 |
 | [ANWI](https://github.com/SanketKarpe/anwi) 💤 | $5 wireless IDS | 28 | 2018-08-03 |
 

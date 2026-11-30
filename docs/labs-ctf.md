@@ -14,14 +14,14 @@ Deliberately vulnerable apps, training platforms, CTF archives and OSCP/OSCE pre
 
 | Tool | Description | ⭐ | Last commit |
 |---|---|--:|---|
-| [SecGen](https://github.com/cliffe/secgen) | Ruby tool that generates randomly vulnerable VMs | 2.8k | 2026-11-23 |
-| [permeate](https://github.com/78778443/permeate) | Vulnerable web system for pentest drills and teaching | 289 | 2026-11-23 |
-| [OWASP Security Shepherd](https://github.com/OWASP/SecurityShepherd) | Web and mobile security training platform | 1.5k | 2026-11-20 |
+| [awesome-cyber-skills](https://github.com/joe-shenouda/awesome-cyber-skills) | Curated hacking practice environments | 4.8k | 2026-11-30 |
+| [SecGen](https://github.com/cliffe/secgen) | Ruby tool that generates randomly vulnerable VMs | 2.8k | 2026-11-29 |
+| [OWASP Security Shepherd](https://github.com/OWASP/SecurityShepherd) | Web and mobile security training platform | 1.5k | 2026-11-28 |
+| [permeate](https://github.com/78778443/permeate) | Vulnerable web system for pentest drills and teaching | 288 | 2026-11-23 |
 | [DVWA](https://github.com/digininja/DVWA) | Damn Vulnerable Web Application practice lab | 14.1k | 2026-11-17 |
 | [WebGoat](https://github.com/WebGoat/WebGoat) | Deliberately insecure web app for practicing vulnerabilities | 9.5k | 2026-11-09 |
 | [Vulhub](https://github.com/vulhub/vulhub) | Pre-built vulnerable environments with Docker Compose | 21.5k | 2026-10-17 |
-| [awesome-cyber-skills](https://github.com/joe-shenouda/awesome-cyber-skills) | Curated hacking practice environments | 4.8k | 2026-09-17 |
-| [vulnerable-node](https://github.com/cr0hn/vulnerable-node) | Intentionally vulnerable Node.js app (like OWASP NodeGoat) | 493 | 2026-09-08 |
+| [vulnerable-node](https://github.com/cr0hn/vulnerable-node) | Intentionally vulnerable Node.js app (like OWASP NodeGoat) | 495 | 2026-09-08 |
 | [DSVW](https://github.com/stamparm/DSVW) | Damn Small Vulnerable Web, a tiny vulnerable web app | 887 | 2026-08-19 |
 | [Vulfocus](https://github.com/fofapro/vulfocus) | Vulnerability environment platform built on ready-to-run Docker images | 3.5k | 2025-09-09 |
 | [Metasploitable3](https://github.com/rapid7/metasploitable3/) | Intentionally vulnerable VM (Rapid7) | 5.8k | 2025-02-13 |
@@ -33,7 +33,7 @@ Deliberately vulnerable apps, training platforms, CTF archives and OSCP/OSCE pre
 | [H1ve](https://github.com/D0g3-Lab/H1ve) 💤 | CTF platform supporting jeopardy and attack/defense modes | 655 | 2020-11-25 |
 | [vulstudy](https://github.com/c0ny1/vulstudy) 💤 | Spin up 17 vulnerable labs with Docker in one command | 2.5k | 2020-03-25 |
 | [upload-labs](https://github.com/c0ny1/upload-labs) 💤 | Comprehensive file-upload vulnerability lab | 4.2k | 2020-01-15 |
-| [Web-Security-Attack](https://github.com/hongriSec/Web-Security-Attack) 💤 | Hands-on web security article series and HTB lab write-ups | 953 | 2019-12-20 |
+| [Web-Security-Attack](https://github.com/hongriSec/Web-Security-Attack) 💤 | Hands-on web security article series and HTB lab write-ups | 954 | 2019-12-20 |
 | [docker-vulnerability-environment](https://github.com/MyKings/docker-vulnerability-environment) 💤 | Docker-based vulnerability practice environments | 392 | 2019-05-31 |
 | [pentest_tools](https://github.com/l3m0n/pentest_tools) ⚠️ 💤 | Assorted pentest tools | 625 | 2019-01-22 |
 | [bootcamp](https://github.com/devsecops/bootcamp) 💤 | DevSecOps bootcamp | 802 | 2019-01-05 |
@@ -74,14 +74,14 @@ Deliberately vulnerable apps, training platforms, CTF archives and OSCP/OSCE pre
 
 | Tool | Description | ⭐ | Last commit |
 |---|---|--:|---|
-| [RoadMap](https://github.com/nairuzabulhul/R3d-Buck3T) | GitBook: OSCP RoadMap | 135 | 2026-11-11 |
+| [RoadMap](https://github.com/nairuzabulhul/R3d-Buck3T) | GitBook: OSCP RoadMap | 136 | 2026-11-11 |
 | [OSCP-Exam-Report-Template-Markdown](https://github.com/noraj/OSCP-Exam-Report-Template-Markdown) | 📙 Markdown Templates for Offensive Security OSCP, OSWE, OSCE, OSEE, OSWP exam report | 4.2k | 2026-08-12 |
 | [Cheatsheet-God](https://github.com/OlivierLaflamme/Cheatsheet-God) | Penetration Testing Reference Bank - OSCP / PTP & PTX Cheatsheet | 5.7k | 2024-12-12 |
 | [OSCP](https://github.com/tagnullde/OSCP) | OSCP-Cheatsheet | 230 | 2024-07-17 |
 | [awesome-oscp](https://github.com/0x4D31/awesome-oscp) | A curated list of awesome OSCP resources | 3.5k | 2024-04-28 |
-| [OSCP-Human-Guide](https://github.com/six2dez/OSCP-Human-Guide) 💤 | OSCP-Human-Guide | 856 | 2022-06-15 |
+| [OSCP-Human-Guide](https://github.com/six2dez/OSCP-Human-Guide) 💤 | OSCP-Human-Guide | 857 | 2022-06-15 |
 | [OSCP-PwK](https://github.com/so87/OSCP-PwK) 💤 | Good For OSCP Training | 488 | 2021-08-25 |
-| [OSCP-Automation](https://github.com/C-Cracks/OSCP-Automation) 💤 | OSCP-Automation:A collection of personal scripts used in hacking excercises. | 153 | 2020-10-15 |
+| [OSCP-Automation](https://github.com/C-Cracks/OSCP-Automation) 💤 | OSCP-Automation:A collection of personal scripts used in hacking excercises. | 154 | 2020-10-15 |
 | [OSCP-Archives](https://github.com/CyDefUnicorn/OSCP-Archives) 💤 | An archive of everything related to OSCP | 655 | 2020-09-14 |
 | [OSCE-Prep](https://github.com/snoopysecurity/OSCE-Prep) 💤 | A list of freely available resources that can be used as a prerequisite before taking OSCE. | 237 | 2020-08-21 |
 | [Powerless](https://github.com/gladiatx0r/Powerless) 💤 | Windows privilege escalation (enumeration) script designed with OSCP labs (legacy Windows) in mind | 485 | 2020-08-04 |

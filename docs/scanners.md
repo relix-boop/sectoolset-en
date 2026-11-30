@@ -15,32 +15,32 @@ Network, subdomain, web, TLS, code and secrets scanners.
 
 | Tool | Description | ⭐ | Last commit |
 |---|---|--:|---|
-| [Nmap](https://github.com/nmap/nmap) | The network scanner | 14.1k | 2026-11-22 |
+| [Nmap](https://github.com/nmap/nmap) | The network scanner | 14.1k | 2026-11-29 |
 | [awesome-burp-extensions](https://github.com/snoopysecurity/awesome-burp-extensions) | Awesome Burp Extensions | 3.5k | 2026-11-18 |
 | [Tsunami](https://github.com/google/tsunami-security-scanner) | Google's extensible network scanner for high-confidence critical vulns | 8.6k | 2026-11-16 |
 | [OneForAll](https://github.com/shmilylty/OneForAll) | Powerful subdomain enumeration tool | 10.2k | 2026-11-02 |
 | [wafw00f](https://github.com/EnableSecurity/wafw00f) | Fingerprint WAF products | 6.6k | 2026-04-19 |
 | [BBScan](https://github.com/lijiejie/BBScan) | Mini batch scanner for information leaks | 2.4k | 2024-12-31 |
 | [subDomainsBrute](https://github.com/lijiejie/subDomainsBrute) 💤 | Subdomain brute-forcer | 3.6k | 2022-09-15 |
-| [HellRaiser](https://github.com/m0nad/HellRaiser) 💤 | Port-based vuln scanning with CVE correlation | 586 | 2022-02-26 |
+| [HellRaiser](https://github.com/m0nad/HellRaiser) 💤 | Port-based vuln scanning with CVE correlation | 587 | 2022-02-26 |
 | [goscan](https://github.com/marco-lancini/goscan) 💤 | Interactive network scanner written in Go | 1.0k | 2020-08-21 |
 | [Vxscan](https://github.com/al0ne/Vxscan) 💤 | Fingerprinting, OS detection, weak passwords, PoC scans, SQLi, CDN bypass | 1.8k | 2020-01-02 |
 | [PublicMonitors](https://github.com/grayddq/PublicMonitors) 💤 | Scan public IP lists for port/service changes and weak passwords | 607 | 2020-01-02 |
 | [femida](https://github.com/wish-i-was/femida) 💤 | Burp Suite extension for automated blind injection discovery | 282 | 2019-10-10 |
-| [Seccubus](https://github.com/seccubus/seccubus) 💤 | Automated vulnerability scanning, reporting and analysis | 708 | 2019-07-12 |
+| [Seccubus](https://github.com/seccubus/seccubus) 💤 | Automated vulnerability scanning, reporting and analysis | 707 | 2019-07-12 |
 | [Nessus_to_report](https://github.com/Bypass007/Nessus_to_report) 💤 | Generate vulnerability reports from Nessus scans (Chinese) | 369 | 2019-05-28 |
 | [w8fuckcdn](https://github.com/boy-hack/w8fuckcdn) 💤 | Find origin IPs behind CDNs by scanning the internet | 779 | 2019-04-07 |
 | [Dracnmap](https://github.com/screetsec/Dracnmap) 💤 | Nmap wrapper for port scanning | 1.4k | 2017-10-11 |
 | [LNScan](https://github.com/sowish/LNScan) 💤 | Internal network scanner | 208 | 2016-08-27 |
 | [LocalNetworkScanner](https://github.com/SkyLined/LocalNetworkScanner) 💤 | Browser-based internal network scanner | 160 | 2016-05-27 |
-| [doom](https://github.com/lietdai/doom) 💤 | Distributed port-scanning task dispatcher | 135 | 2015-12-01 |
+| [doom](https://github.com/lietdai/doom) 💤 | Distributed port-scanning task dispatcher | 134 | 2015-12-01 |
 | [polaris-lab.com](http://www.polaris-lab.com/index.php/archives/390/) | Recommended Nmap NSE scripts (blog post) |  |  |
 
 ## Recon & Subdomain Enumeration
 
 | Tool | Description | ⭐ | Last commit |
 |---|---|--:|---|
-| [Vuls](https://github.com/future-architect/vuls) | Agentless Linux vulnerability scanner | 12.4k | 2026-11-18 |
+| [Vuls](https://github.com/future-architect/vuls) | Agentless Linux vulnerability scanner | 12.4k | 2026-11-27 |
 | [Scanners-Box](https://github.com/We5ter/Scanners-Box) | Collection of open-source scanners built by practitioners | 9.2k | 2026-11-18 |
 | [Angry IP Scanner](https://github.com/angryip/ipscan) | Fast, friendly network scanner | 5.2k | 2026-11-16 |
 | [DreamCatcher](https://github.com/reyjrar/DreamCatcher) | DNS monitoring suite | 24 | 2026-11-12 |
@@ -55,7 +55,7 @@ Network, subdomain, web, TLS, code and secrets scanners.
 | [SPARTA](https://github.com/SECFORCE/sparta) 💤 | Network infrastructure pentest GUI (integrates Nmap, Hydra, etc.) | 1.7k | 2020-08-17 |
 | [NoSQLAttack](https://github.com/youngyangyang04/NoSQLAttack) 💤 | MongoDB vulnerability scanner | 317 | 2020-08-05 |
 | [Sublist3r](https://github.com/aboul3la/Sublist3r) 💤 | Subdomain enumeration via search engines and OSINT | 11.1k | 2020-07-29 |
-| [Bluto](https://github.com/darryllane/Bluto) 💤 | Recon: DNS and email enumeration | 670 | 2020-05-12 |
+| [Bluto](https://github.com/darryllane/Bluto) 💤 | Recon: DNS and email enumeration | 671 | 2020-05-12 |
 | [Joy](https://github.com/cisco/joy) 🗄️ 💤 | Cisco's packet capture, flow analysis, forensics and monitoring tool | 1.4k | 2019-11-08 |
 | [vane](https://github.com/delvelabs/vane) 🗄️ 💤 | Fork of the WPScan WordPress vulnerability scanner | 210 | 2019-08-23 |
 | [davscan](https://github.com/Graph-X/davscan) 💤 | WebDAV fingerprinting and vulnerability scanning | 120 | 2019-07-09 |
@@ -73,21 +73,21 @@ Network, subdomain, web, TLS, code and secrets scanners.
 
 | Tool | Description | ⭐ | Last commit |
 |---|---|--:|---|
+| [gosec](https://github.com/securego/gosec) | Go source security scanner | 9.0k | 2026-11-30 |
+| [WPScan](https://github.com/wpscanteam/wpscan) | WordPress vulnerability scanner | 9.9k | 2026-11-24 |
 | [Brakeman](https://github.com/presidentbeef/brakeman) | Static analysis for Ruby on Rails | 7.3k | 2026-11-20 |
-| [WPScan](https://github.com/wpscanteam/wpscan) | WordPress vulnerability scanner | 9.9k | 2026-11-19 |
-| [gosec](https://github.com/securego/gosec) | Go source security scanner | 9.0k | 2026-11-13 |
 | [OpenDoor](https://github.com/stanislav-web/OpenDoor) | Web directory scanner | 1.0k | 2026-11-08 |
 | [dirsearch](https://github.com/maurosoria/dirsearch) | Web path brute-forcer | 15.1k | 2026-11-03 |
 | [Find Security Bugs](https://github.com/find-sec-bugs/find-sec-bugs) | SpotBugs plugin for Java web and Android security audits | 2.5k | 2026-11-03 |
 | [Nikto](https://github.com/sullo/nikto) | Web server scanner | 10.9k | 2026-08-15 |
 | [WhatWeb](https://github.com/urbanadventurer/whatweb) | Web fingerprinting: CMS, JS libraries, servers, versions, emails, frameworks | 7.0k | 2026-04-02 |
-| [J2EEScan](https://github.com/ilmila/J2EEScan) | Burp extension for J2EE vulnerabilities | 678 | 2025-10-29 |
+| [J2EEScan](https://github.com/ilmila/J2EEScan) | Burp extension for J2EE vulnerabilities | 679 | 2025-10-29 |
 | [Raccoon](https://github.com/evyatarmeged/Raccoon) | Reconnaissance and information gathering | 4.1k | 2025-06-10 |
 | [veinmind-tools](https://github.com/chaitin/veinmind-tools) | Scan container images for secrets, weak passwords, malware, suspicious history and backdoors | 1.7k | 2024-01-10 |
 | [dawnscanner](https://github.com/thesp0nge/dawnscanner) 💤 | Ruby source code security scanner | 746 | 2023-11-13 |
 | [repo-security-scanner](https://github.com/techjacker/repo-security-scanner) 💤 | Find accidentally committed secrets and keys in git repos (Go) | 1.2k | 2022-09-01 |
 | [GitHub-Audit](https://github.com/mozilla-services/GitHub-Audit) 🗄️ 💤 | Mozilla's GitHub configuration audit tooling | 136 | 2021-10-25 |
-| [Taipan](https://github.com/enkomio/Taipan) 💤 | Web application security scanner | 460 | 2021-05-07 |
+| [Taipan](https://github.com/enkomio/Taipan) 💤 | Web application security scanner | 462 | 2021-05-07 |
 | [GitPrey](https://github.com/repoog/GitPrey) 💤 | Scan GitHub for sensitive information | 604 | 2020-11-26 |
 | [w3af](https://github.com/andresriancho/w3af) 💤 | Web application attack and audit framework | 4.9k | 2020-06-16 |
 | [GoLismero](https://github.com/golismero/golismero) 🗄️ 💤 | Web scanning framework | 881 | 2020-04-16 |
