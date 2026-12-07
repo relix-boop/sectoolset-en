@@ -46,24 +46,24 @@ Tools presented at the Black Hat USA 2018 Arsenal (historical snapshot).
 |---|---|--:|---|
 | [rastrea2r](https://github.com/rastrea2r/rastrea2r) | Collect and hunt for IOCs across endpoints | 237 | 2026-10-12 |
 | [RedHunt OS](https://github.com/redhuntlabs/RedHunt-OS) | VM for adversary emulation and threat hunting | 1.3k | 2025-01-22 |
-| [Bro (now Zeek)](https://github.com/bro/bro) 🗄️ 💤 | Network security monitor | 175 | 2023-03-24 |
+| [Bro (now Zeek)](https://github.com/bro/bro) 🗄️ 💤 | Network security monitor | 174 | 2023-03-24 |
 | [CyBot](https://github.com/cylance/CyBot) 💤 | Open-source threat intel chatbot | 316 | 2019-09-17 |
 
 ## Exploitation & Ethical Hacking
 
 | Tool | Description | ⭐ | Last commit |
 |---|---|--:|---|
-| [Merlin](https://github.com/Ne0nd0g/merlin) ⚠️ | Cross-platform HTTP/2 C2 server and agent | 5.6k | 2026-10-15 |
+| [Merlin](https://github.com/Ne0nd0g/merlin) ⚠️ | Cross-platform HTTP/2 C2 server and agent | 5.7k | 2026-10-15 |
 | [RouterSploit](https://github.com/threat9/routersploit) | Exploitation framework for embedded devices | 13.4k | 2026-05-05 |
-| [DockerSecurityPlayground](https://github.com/DockerSecurityPlayground/DSP) | Security labs on Docker | 642 | 2026-03-11 |
+| [DockerSecurityPlayground](https://github.com/DockerSecurityPlayground/DSP) | Security labs on Docker | 643 | 2026-03-11 |
 | [AVET](https://github.com/govolution/avet) ⚠️ | Antivirus evasion tool | 1.8k | 2025-04-23 |
 
 ## Hardware / Embedded
 
 | Tool | Description | ⭐ | Last commit |
 |---|---|--:|---|
-| [JTAGulator](https://github.com/grandideastudio/jtagulator) | Identify on-chip debug interfaces | 826 | 2026-09-02 |
-| [Walrus](https://github.com/TeamWalrus/Walrus) 🗄️ 💤 | Android app for card-cloning devices | 491 | 2019-06-17 |
+| [JTAGulator](https://github.com/grandideastudio/jtagulator) | Identify on-chip debug interfaces | 829 | 2026-09-02 |
+| [Walrus](https://github.com/TeamWalrus/Walrus) 🗄️ 💤 | Android app for card-cloning devices | 493 | 2019-06-17 |
 | [Micro-Renovator](https://github.com/syncsrc/MicroRenovator) 💤 | Apply CPU microcode updates from code | 42 | 2018-08-25 |
 | [TumbleRF](https://github.com/riverloopsec/tumblerf) 💤 | RF fuzzing framework | 167 | 2018-03-15 |
 
@@ -71,7 +71,7 @@ Tools presented at the Black Hat USA 2018 Arsenal (historical snapshot).
 
 | Tool | Description | ⭐ | Last commit |
 |---|---|--:|---|
-| [BLE CTF](https://github.com/hackgnar/ble_ctf) | Bluetooth Low Energy CTF | 794 | 2026-08-07 |
+| [BLE CTF](https://github.com/hackgnar/ble_ctf) | Bluetooth Low Energy CTF | 796 | 2026-08-07 |
 | [WHID Injector](https://github.com/whid-injector/WHID) 💤 | Wi-Fi HID attack device | 1.8k | 2023-09-22 |
 | [DECAF](https://github.com/decaf-project/DECAF) 💤 | Extensible dynamic binary analysis platform | 839 | 2021-02-18 |
 
@@ -106,7 +106,7 @@ Tools presented at the Black Hat USA 2018 Arsenal (historical snapshot).
 
 | Tool | Description | ⭐ | Last commit |
 |---|---|--:|---|
-| [DejaVu](https://github.com/bhdresh/Dejavu) | Open-source deception framework | 440 | 2025-08-02 |
+| [DejaVu](https://github.com/bhdresh/Dejavu) | Open-source deception framework | 442 | 2025-08-02 |
 | [Chiron-ELK](https://github.com/jzadeh/chiron-elk) 💤 | Home network analytics and ML threat detection | 137 | 2019-03-20 |
 | [ANWI](https://github.com/SanketKarpe/anwi) 💤 | $5 wireless IDS | 28 | 2018-08-03 |
 

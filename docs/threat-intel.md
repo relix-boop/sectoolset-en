@@ -13,17 +13,17 @@ Threat intel feeds and platforms, OSINT, DFIR resources and honeypots.
 
 | Tool | Description | ⭐ | Last commit |
 |---|---|--:|---|
-| [OpenCTI](https://github.com/OpenCTI-Platform/opencti) | Open cyber threat intelligence platform (source) | 10.5k | 2026-11-30 |
-| [Maltrail](https://github.com/stamparm/maltrail) | Malicious traffic detection system | 8.7k | 2026-11-30 |
-| [AIL framework](https://github.com/CIRCL/AIL-framework) | Analysis of information leaks | 1.4k | 2026-11-30 |
-| [Dradis CE](https://github.com/dradis/dradis-ce) | Collaboration and reporting for security teams | 850 | 2026-11-30 |
-| [awesome-osint](https://github.com/jivoi/awesome-osint) | OSINT sources and tools | 31.5k | 2026-11-29 |
+| [OpenCTI](https://github.com/OpenCTI-Platform/opencti) | Open cyber threat intelligence platform (source) | 10.5k | 2026-12-07 |
+| [Dradis CE](https://github.com/dradis/dradis-ce) | Collaboration and reporting for security teams | 851 | 2026-12-07 |
+| [YARA](https://github.com/VirusTotal/yara) | Pattern-matching swiss army knife for malware research | 10.1k | 2026-12-05 |
+| [misp-taxonomies](https://github.com/MISP/misp-taxonomies) | MISP taxonomies | 310 | 2026-12-05 |
+| [Maltrail](https://github.com/stamparm/maltrail) | Malicious traffic detection system | 8.7k | 2026-12-04 |
+| [AIL framework](https://github.com/CIRCL/AIL-framework) | Analysis of information leaks | 1.4k | 2026-12-04 |
+| [awesome-forensics](https://github.com/Cugu/awesome-forensics) | Digital forensics tools and resources | 5.3k | 2026-12-03 |
+| [awesome-osint](https://github.com/jivoi/awesome-osint) | OSINT sources and tools | 31.7k | 2026-11-29 |
 | [TorBot](https://github.com/DedSecInside/TorBot) | Deep and Dark Web OSINT Tool | 5.3k | 2026-11-29 |
-| [misp-taxonomies](https://github.com/MISP/misp-taxonomies) | MISP taxonomies | 310 | 2026-11-29 |
 | [awesome-incident-response](https://github.com/meirwah/awesome-incident-response) | Tools and resources for IR and forensics | 9.6k | 2026-11-26 |
-| [YARA](https://github.com/VirusTotal/yara) | Pattern-matching swiss army knife for malware research | 10.1k | 2026-11-24 |
 | [Adversarial Robustness Toolbox (IBM)](https://github.com/Trusted-AI/adversarial-robustness-toolbox) | ML attack and defense library | 6.3k | 2026-11-24 |
-| [awesome-forensics](https://github.com/Cugu/awesome-forensics) | Digital forensics tools and resources | 5.3k | 2026-11-24 |
 | [Scylla](https://github.com/MikeChongCan/scylla) | Intelligent IP proxy pool | 4.0k | 2026-11-03 |
 | [hBlock](https://github.com/hectorm/hblock) | Hosts-based blocking of ads, trackers and malicious domains | 2.0k | 2026-10-31 |
 | [awesome-threat-intelligence](https://github.com/hslatman/awesome-threat-intelligence) | Threat intel resources | 10.9k | 2026-10-30 |
@@ -50,7 +50,7 @@ Threat intel feeds and platforms, OSINT, DFIR resources and honeypots.
 | [bug-monitor](https://github.com/Shadow2chery/bug-monitor) 💤 | Real-time alerts for Seebug, Struts and CVE advisories | 268 | 2018-04-18 |
 | [dataShark](https://github.com/makemytrip/dataShark) 💤 | Security and network event analytics on Apache Spark | 43 | 2017-02-14 |
 | [gitscan](https://github.com/sea-god/gitscan) 💤 | Monitor fresh GitHub pushes for leaked emails/credentials | 72 | 2016-11-29 |
-| [Regex-DoS](https://github.com/jagracey/Regex-DoS) 💤 | ReDoS scanner | 180 | 2016-06-04 |
+| [Regex-DoS](https://github.com/jagracey/Regex-DoS) 💤 | ReDoS scanner | 181 | 2016-06-04 |
 | [GitHarvester](https://github.com/metac0rtex/GitHarvester) 💤 | Harvest information from GitHub repos | 314 | 2016-05-22 |
 | [bta](https://github.com/airbus-seclab/bta) 💤 | BTA is an open-source Active Directory security audit framework | 138 | 2016-03-25 |
 | [hmac-timing-attacks](https://github.com/eggie5/hmac-timing-attacks) 💤 | Code for the HMAC timing attack analysis | 23 | 2013-09-19 |
@@ -62,18 +62,18 @@ Threat intel feeds and platforms, OSINT, DFIR resources and honeypots.
 
 | Tool | Description | ⭐ | Last commit |
 |---|---|--:|---|
-| [Cowrie](https://github.com/cowrie/cowrie) | SSH/Telnet honeypot (Kippo successor) | 6.7k | 2026-11-30 |
-| [Cowrie](https://github.com/cowrie/cowrie) | Medium-interaction SSH/Telnet honeypot logging brute force and shell activity | 6.7k | 2026-11-30 |
+| [Cowrie](https://github.com/cowrie/cowrie) | SSH/Telnet honeypot (Kippo successor) | 6.8k | 2026-12-07 |
+| [Cowrie](https://github.com/cowrie/cowrie) | Medium-interaction SSH/Telnet honeypot logging brute force and shell activity | 6.8k | 2026-12-07 |
+| [Conpot](https://github.com/mushorg/conpot) | ICS/SCADA honeypot | 1.6k | 2026-12-04 |
 | [Mailoney](https://github.com/phin3has/mailoney) | SMTP honeypot | 287 | 2026-11-21 |
 | [T-Pot](https://github.com/telekom-security/tpotce) | All-in-one multi-honeypot platform with dashboards | 9.8k | 2026-11-19 |
-| [Conpot](https://github.com/mushorg/conpot) | ICS/SCADA honeypot | 1.6k | 2026-11-09 |
 | [awesome-honeypots](https://github.com/paralax/awesome-honeypots) | Honeypot resources | 10.7k | 2026-06-01 |
 | [HFish](https://github.com/hacklcx/HFish) | Enterprise deception/honeypot platform | 4.6k | 2026-03-13 |
 | [Glastopf](https://github.com/mushorg/glastopf) 💤 | Web application honeypot | 608 | 2023-10-22 |
 | [Kippo](https://github.com/desaster/kippo) 💤 | SSH honeypot | 1.7k | 2023-08-26 |
 | [MongoDB-HoneyProxy](https://github.com/Plazmaz/MongoDB-HoneyProxy) 💤 | MongoDB honeypot proxy | 92 | 2023-02-20 |
 | [opencanary_web](https://github.com/p1r06u3/opencanary_web) 💤 | Web management for OpenCanary | 671 | 2021-02-18 |
-| [Dionaea](https://github.com/DinoTools/dionaea) 💤 | Low-interaction honeypot emulating FTP/HTTP/MSSQL/MySQL/SMB | 823 | 2021-02-08 |
+| [Dionaea](https://github.com/DinoTools/dionaea) 💤 | Low-interaction honeypot emulating FTP/HTTP/MSSQL/MySQL/SMB | 826 | 2021-02-08 |
 | [OpenSource-HoneyPot](https://github.com/XiaoXiaoGuaiXiaShi/OpenSource-HoneyPot) 💤 | Notes and research on open-source honeypots | 56 | 2021-01-31 |
 | [Wordpot](https://github.com/gbrindisi/wordpot) 💤 | WordPress honeypot detecting plugin/theme/timthumb probes | 190 | 2018-10-16 |
 | [Dionaea fork](https://github.com/atiger77/Dionaea) 💤 | Web/service honeypot | 177 | 2016-08-11 |

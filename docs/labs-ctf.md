@@ -14,21 +14,21 @@ Deliberately vulnerable apps, training platforms, CTF archives and OSCP/OSCE pre
 
 | Tool | Description | ⭐ | Last commit |
 |---|---|--:|---|
+| [WebGoat](https://github.com/WebGoat/WebGoat) | Deliberately insecure web app for practicing vulnerabilities | 9.5k | 2026-12-07 |
+| [SecGen](https://github.com/cliffe/secgen) | Ruby tool that generates randomly vulnerable VMs | 2.8k | 2026-12-04 |
+| [OWASP Security Shepherd](https://github.com/OWASP/SecurityShepherd) | Web and mobile security training platform | 1.5k | 2026-12-04 |
 | [awesome-cyber-skills](https://github.com/joe-shenouda/awesome-cyber-skills) | Curated hacking practice environments | 4.8k | 2026-11-30 |
-| [SecGen](https://github.com/cliffe/secgen) | Ruby tool that generates randomly vulnerable VMs | 2.8k | 2026-11-29 |
-| [OWASP Security Shepherd](https://github.com/OWASP/SecurityShepherd) | Web and mobile security training platform | 1.5k | 2026-11-28 |
 | [permeate](https://github.com/78778443/permeate) | Vulnerable web system for pentest drills and teaching | 288 | 2026-11-23 |
 | [DVWA](https://github.com/digininja/DVWA) | Damn Vulnerable Web Application practice lab | 14.1k | 2026-11-17 |
-| [WebGoat](https://github.com/WebGoat/WebGoat) | Deliberately insecure web app for practicing vulnerabilities | 9.5k | 2026-11-09 |
-| [Vulhub](https://github.com/vulhub/vulhub) | Pre-built vulnerable environments with Docker Compose | 21.5k | 2026-10-17 |
-| [vulnerable-node](https://github.com/cr0hn/vulnerable-node) | Intentionally vulnerable Node.js app (like OWASP NodeGoat) | 495 | 2026-09-08 |
+| [Vulhub](https://github.com/vulhub/vulhub) | Pre-built vulnerable environments with Docker Compose | 21.6k | 2026-10-17 |
+| [vulnerable-node](https://github.com/cr0hn/vulnerable-node) | Intentionally vulnerable Node.js app (like OWASP NodeGoat) | 496 | 2026-09-08 |
 | [DSVW](https://github.com/stamparm/DSVW) | Damn Small Vulnerable Web, a tiny vulnerable web app | 887 | 2026-08-19 |
 | [Vulfocus](https://github.com/fofapro/vulfocus) | Vulnerability environment platform built on ready-to-run Docker images | 3.5k | 2025-09-09 |
 | [Metasploitable3](https://github.com/rapid7/metasploitable3/) | Intentionally vulnerable VM (Rapid7) | 5.8k | 2025-02-13 |
 | [Berserker](https://github.com/zer0yu/Berserker) | Fuzzing payload collection for pentests and CTFs | 311 | 2024-08-14 |
 | [DoraBox](https://github.com/overspace-labs/DoraBox) 🗄️ 💤 | Learn common web vulnerabilities by attacking and defending | 798 | 2023-07-15 |
-| [infosec_getting_started](https://github.com/gradiuscypher/infosec_getting_started) 💤 | Infosec starter kit: blogs, certifications, courses, communities, podcasts and tools | 619 | 2023-01-05 |
-| [Injectify](https://github.com/samdenty/injectify) 💤 | Build advanced MITM attack sites quickly | 686 | 2022-05-12 |
+| [infosec_getting_started](https://github.com/gradiuscypher/infosec_getting_started) 💤 | Infosec starter kit: blogs, certifications, courses, communities, podcasts and tools | 620 | 2023-01-05 |
+| [Injectify](https://github.com/samdenty/injectify) 💤 | Build advanced MITM attack sites quickly | 685 | 2022-05-12 |
 | [Hackazon](https://github.com/rapid7/hackazon) 🗄️ 💤 | Free vulnerable web store built like modern rich-client and mobile apps | 1.0k | 2021-03-11 |
 | [H1ve](https://github.com/D0g3-Lab/H1ve) 💤 | CTF platform supporting jeopardy and attack/defense modes | 655 | 2020-11-25 |
 | [vulstudy](https://github.com/c0ny1/vulstudy) 💤 | Spin up 17 vulnerable labs with Docker in one command | 2.5k | 2020-03-25 |
@@ -52,12 +52,12 @@ Deliberately vulnerable apps, training platforms, CTF archives and OSCP/OSCE pre
 
 | Tool | Description | ⭐ | Last commit |
 |---|---|--:|---|
+| [ctf-tools](https://github.com/zardus/ctf-tools) | Large collection of CTF and security tools | 9.6k | 2026-12-02 |
 | [Google CTF](https://github.com/google/google-ctf/) | Challenges and solutions (2017 onward) | 5.1k | 2026-11-16 |
-| [ctf-tools](https://github.com/zardus/ctf-tools) | Large collection of CTF and security tools | 9.6k | 2026-10-21 |
 | [CTF_repo](https://github.com/Hcamael/CTF_repo) | CTF challenge collection | 15 | 2026-03-19 |
 | [ctf](https://github.com/p4-team/ctf) | P4 team CTF write-ups and tools | 1.8k | 2024-09-18 |
 | [resources](https://github.com/ctfs/resources) 💤 | CTF resources and guides | 1.8k | 2020-10-14 |
-| [awesome-ctf](https://github.com/apsdehal/awesome-ctf) 💤 | CTF frameworks, libraries, resources and tutorials | 12.0k | 2020-05-18 |
+| [awesome-ctf](https://github.com/apsdehal/awesome-ctf) 💤 | CTF frameworks, libraries, resources and tutorials | 12.1k | 2020-05-18 |
 | [AXB-CTF](https://github.com/D0g3-Lab/i-SOON_CTF_2018) 💤 | D0g3 AXB CTF 2018 challenge environments and source | 44 | 2018-11-28 |
 | [FBCTF](https://github.com/facebookarchive/fbctf) 🗄️ 💤 | Facebook's CTF platform | 6.5k | 2018-09-14 |
 | [write-ups-2016](https://github.com/ctfs/write-ups-2016) 💤 | CTF write-ups archive (2016) | 1.6k | 2018-06-12 |

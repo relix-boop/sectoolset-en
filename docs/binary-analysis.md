@@ -14,11 +14,11 @@ Reverse engineering, binary rewriting, static analysis and mobile app security.
 
 | Tool | Description | ⭐ | Last commit |
 |---|---|--:|---|
-| [ShellCheck](https://github.com/koalaman/shellcheck) | Static analysis for shell scripts | 40.4k | 2026-11-30 |
-| [awesome-static-analysis](https://github.com/analysis-tools-dev/static-analysis) | Static analysis tools and linters for many languages | 14.9k | 2026-11-30 |
-| [angr](https://github.com/angr/angr) | Binary analysis platform (symbolic execution) | 9.4k | 2026-11-30 |
-| [cutter](https://github.com/rizinorg/cutter) | A Qt and C++ GUI for radare2 reverse engineering framework | 20.3k | 2026-11-27 |
-| [chipwhisperer](https://github.com/newaetech/chipwhisperer) | Chipwhisperer -- toolchain for side-channel power analysis and glitching attacks | 1.6k | 2026-11-24 |
+| [angr](https://github.com/angr/angr) | Binary analysis platform (symbolic execution) | 9.5k | 2026-12-07 |
+| [chipwhisperer](https://github.com/newaetech/chipwhisperer) | Chipwhisperer -- toolchain for side-channel power analysis and glitching attacks | 1.6k | 2026-12-04 |
+| [ShellCheck](https://github.com/koalaman/shellcheck) | Static analysis for shell scripts | 40.4k | 2026-12-03 |
+| [awesome-static-analysis](https://github.com/analysis-tools-dev/static-analysis) | Static analysis tools and linters for many languages | 14.9k | 2026-12-03 |
+| [cutter](https://github.com/rizinorg/cutter) | A Qt and C++ GUI for radare2 reverse engineering framework | 20.3k | 2026-12-02 |
 | [ICS-Security-Tools](https://github.com/ITI/ICS-Security-Tools) | ICS Security Tools, Tips, and Trade | 2.1k | 2026-11-01 |
 | [PINCE](https://github.com/korcankaraokcu/PINCE) | Linux reverse-engineering/memory tool (Cheat Engine–like) | 3.2k | 2026-09-18 |
 | [binwalk](https://github.com/ReFirmLabs/binwalk) | Firmware analysis and extraction | 14.8k | 2026-08-11 |
@@ -38,7 +38,7 @@ Reverse engineering, binary rewriting, static analysis and mobile app security.
 | [awesome-firmware-security](https://github.com/PreOS-Security/awesome-firmware-security) 💤 | Platform firmware security resources | 618 | 2019-07-18 |
 | [down_52pojie_cn](https://github.com/ganlvtech/down_52pojie_cn) ⚠️ 💤 | 52pojie "Aipan" cracking toolkit archive | 2.8k | 2019-05-14 |
 | [awesome-reversing](https://github.com/tylerha97/awesome-reversing) 💤 | Reversing books, courses, practice and tools | 4.5k | 2019-03-08 |
-| [stegdetect](https://github.com/abeluck/stegdetect) 🗄️ 💤 | Steganography detection | 426 | 2018-10-31 |
+| [stegdetect](https://github.com/abeluck/stegdetect) 🗄️ 💤 | Steganography detection | 427 | 2018-10-31 |
 | [awesome-vmp](https://github.com/lmy375/awesome-vmp) 🗄️ 💤 | Resources on virtualization-based protectors (VMProtect etc.) | 1.1k | 2018-08-02 |
 | [binmap](https://github.com/quarkslab/binmap) 💤 | Scan a system for binaries and map dependencies | 223 | 2018-07-02 |
 | [libsodium-uwp](https://github.com/charlesportwoodii/libsodium-uwp) 💤 | Libsodium for Universal Windows Platform (UWP) - A secure cryptographic library | 16 | 2018-06-24 |
@@ -50,8 +50,8 @@ Reverse engineering, binary rewriting, static analysis and mobile app security.
 
 | Tool | Description | ⭐ | Last commit |
 |---|---|--:|---|
-| [Pharos](https://github.com/cmu-sei/pharos) | Automated static binary analysis (CMU SEI) | 1.7k | 2026-10-20 |
-| [Macaw](https://github.com/GaloisInc/macaw) | Binary analysis framework (Galois) | 259 | 2026-10-06 |
+| [Macaw](https://github.com/GaloisInc/macaw) | Binary analysis framework (Galois) | 260 | 2026-12-07 |
+| [Pharos](https://github.com/cmu-sei/pharos) | Automated static binary analysis (CMU SEI) | 1.8k | 2026-10-20 |
 | [Uroboros](https://github.com/s3team/uroboros) | Reassembleable disassembly | 219 | 2026-06-22 |
 | [BAP](https://github.com/BinaryAnalysisPlatform/bap) | CMU Binary Analysis Platform | 2.3k | 2026-05-07 |
 | [McSema](https://github.com/lifting-bits/mcsema) 🗄️ 💤 | Lift x86/ARM binaries to LLVM IR | 2.8k | 2022-04-26 |
@@ -71,7 +71,7 @@ Reverse engineering, binary rewriting, static analysis and mobile app security.
 
 | Tool | Description | ⭐ | Last commit |
 |---|---|--:|---|
-| [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) | Automated mobile app security testing (Android, iOS, Windows) | 22.4k | 2026-11-18 |
-| [APKiD](https://github.com/rednaga/APKiD) | Identify Android packers, protectors, obfuscators and compilers | 2.6k | 2026-10-21 |
+| [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) | Automated mobile app security testing (Android, iOS, Windows) | 22.5k | 2026-12-07 |
+| [APKiD](https://github.com/rednaga/APKiD) | Identify Android packers, protectors, obfuscators and compilers | 2.6k | 2026-12-03 |
 | [drozer](https://github.com/ReversecLabs/drozer) | Android security assessment framework | 4.7k | 2026-04-08 |
 | [QARK](https://github.com/linkedin/qark) 💤 | LinkedIn's Android app vulnerability scanner | 3.4k | 2019-04-05 |
