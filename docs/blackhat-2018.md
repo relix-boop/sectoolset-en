@@ -55,14 +55,14 @@ Tools presented at the Black Hat USA 2018 Arsenal (historical snapshot).
 |---|---|--:|---|
 | [Merlin](https://github.com/Ne0nd0g/merlin) ⚠️ | Cross-platform HTTP/2 C2 server and agent | 5.7k | 2026-10-15 |
 | [RouterSploit](https://github.com/threat9/routersploit) | Exploitation framework for embedded devices | 13.4k | 2026-05-05 |
-| [DockerSecurityPlayground](https://github.com/DockerSecurityPlayground/DSP) | Security labs on Docker | 643 | 2026-03-11 |
+| [DockerSecurityPlayground](https://github.com/DockerSecurityPlayground/DSP) | Security labs on Docker | 644 | 2026-03-11 |
 | [AVET](https://github.com/govolution/avet) ⚠️ | Antivirus evasion tool | 1.8k | 2025-04-23 |
 
 ## Hardware / Embedded
 
 | Tool | Description | ⭐ | Last commit |
 |---|---|--:|---|
-| [JTAGulator](https://github.com/grandideastudio/jtagulator) | Identify on-chip debug interfaces | 829 | 2026-09-02 |
+| [JTAGulator](https://github.com/grandideastudio/jtagulator) | Identify on-chip debug interfaces | 830 | 2026-09-02 |
 | [Walrus](https://github.com/TeamWalrus/Walrus) 🗄️ 💤 | Android app for card-cloning devices | 493 | 2019-06-17 |
 | [Micro-Renovator](https://github.com/syncsrc/MicroRenovator) 💤 | Apply CPU microcode updates from code | 42 | 2018-08-25 |
 | [TumbleRF](https://github.com/riverloopsec/tumblerf) 💤 | RF fuzzing framework | 167 | 2018-03-15 |
@@ -71,7 +71,7 @@ Tools presented at the Black Hat USA 2018 Arsenal (historical snapshot).
 
 | Tool | Description | ⭐ | Last commit |
 |---|---|--:|---|
-| [BLE CTF](https://github.com/hackgnar/ble_ctf) | Bluetooth Low Energy CTF | 796 | 2026-08-07 |
+| [BLE CTF](https://github.com/hackgnar/ble_ctf) | Bluetooth Low Energy CTF | 797 | 2026-08-07 |
 | [WHID Injector](https://github.com/whid-injector/WHID) 💤 | Wi-Fi HID attack device | 1.8k | 2023-09-22 |
 | [DECAF](https://github.com/decaf-project/DECAF) 💤 | Extensible dynamic binary analysis platform | 839 | 2021-02-18 |
 

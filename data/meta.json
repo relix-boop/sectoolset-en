@@ -40,12 +40,12 @@
  "13o-bbr-bbq/machine_learning_security": {
   "archived": false,
   "last_commit": "2026-05-07",
-  "stars": 2095
+  "stars": 2094
  },
  "1N3/IntruderPayloads": {
   "archived": false,
   "last_commit": "2021-09-27",
-  "stars": 4007
+  "stars": 4005
  },
  "3gstudent/Pentest-and-Development-Tips": {
   "archived": false,
@@ -75,7 +75,7 @@
  "80vul/phpcodz": {
   "archived": false,
   "last_commit": "2015-09-05",
-  "stars": 673
+  "stars": 674
  },
  "ANELKAOS/ada": {
   "archived": false,
@@ -90,7 +90,7 @@
  "AlessandroZ/LaZagne": {
   "archived": false,
   "last_commit": "2025-09-18",
-  "stars": 11115
+  "stars": 11119
  },
  "AndroidTamer/KnowledgeBase": {
   "archived": false,
@@ -105,8 +105,8 @@
  },
  "Azure/Azure-Sentinel": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 6278
+  "last_commit": "2026-12-14",
+  "stars": 6290
  },
  "B3nac/Android-Reports-and-Resources": {
   "archived": false,
@@ -127,17 +127,17 @@
  "Bypass007/Emergency-Response-Notes": {
   "archived": false,
   "last_commit": "2021-09-02",
-  "stars": 5582
+  "stars": 5583
  },
  "Bypass007/Nessus_to_report": {
   "archived": false,
   "last_commit": "2019-05-28",
-  "stars": 369
+  "stars": 367
  },
  "Bypass007/Safety-Project-Collection": {
   "archived": false,
   "last_commit": "2022-04-11",
-  "stars": 2389
+  "stars": 2386
  },
  "C-Cracks/OSCP-Automation": {
   "archived": false,
@@ -148,7 +148,7 @@
   "archived": false,
   "last_commit": "2026-10-20",
   "renamed_to": "TheHive-Project/Cortex",
-  "stars": 1657
+  "stars": 1658
  },
  "CERTCC/trommel": {
   "archived": true,
@@ -158,17 +158,17 @@
  "CHYbeta/Software-Security-Learning": {
   "archived": false,
   "last_commit": "2018-02-17",
-  "stars": 1278
+  "stars": 1277
  },
  "CIRCL/AIL-framework": {
   "archived": false,
-  "last_commit": "2026-12-04",
+  "last_commit": "2026-12-09",
   "stars": 1387
  },
  "CISOfy/lynis": {
   "archived": false,
   "last_commit": "2026-11-20",
-  "stars": 16887
+  "stars": 16921
  },
  "CVEProject/cvelist": {
   "archived": true,
@@ -189,7 +189,7 @@
   "archived": false,
   "last_commit": "2023-08-06",
   "renamed_to": "RedSiege/Egress-Assess",
-  "stars": 717
+  "stars": 718
  },
  "ChrisTruncer/EyeWitness": {
   "archived": false,
@@ -210,14 +210,14 @@
  },
  "CoreSecurity/impacket": {
   "archived": false,
-  "last_commit": "2026-12-02",
+  "last_commit": "2026-12-09",
   "renamed_to": "fortra/impacket",
-  "stars": 16367
+  "stars": 16385
  },
  "Cugu/awesome-forensics": {
   "archived": false,
   "last_commit": "2026-12-03",
-  "stars": 5280
+  "stars": 5287
  },
  "CyDefUnicorn/OSCP-Archives": {
   "archived": false,
@@ -249,17 +249,17 @@
  "D0g3-Lab/H1ve": {
   "archived": false,
   "last_commit": "2020-11-25",
-  "stars": 655
+  "stars": 654
  },
  "DanMcInerney/LANs.py": {
   "archived": false,
   "last_commit": "2018-11-16",
-  "stars": 2635
+  "stars": 2634
  },
  "DanMcInerney/net-creds": {
   "archived": false,
   "last_commit": "2019-12-18",
-  "stars": 1877
+  "stars": 1878
  },
  "DataSoft/Honeyd": {
   "archived": false,
@@ -269,22 +269,22 @@
  "DataSploit/datasploit": {
   "archived": false,
   "last_commit": "2025-11-20",
-  "stars": 3346
+  "stars": 3344
  },
  "DedSecInside/TorBot": {
   "archived": false,
   "last_commit": "2026-11-29",
-  "stars": 5299
+  "stars": 5330
  },
  "Developer-Y/cs-video-courses": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 85135
+  "last_commit": "2026-12-13",
+  "stars": 85176
  },
  "DinoTools/dionaea": {
   "archived": false,
   "last_commit": "2021-02-08",
-  "stars": 826
+  "stars": 828
  },
  "Dliv3/Venom": {
   "archived": false,
@@ -293,8 +293,8 @@
  },
  "EbookFoundation/free-programming-books": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 403392
+  "last_commit": "2026-12-13",
+  "stars": 403783
  },
  "EgeBalci/The-Eye": {
   "archived": true,
@@ -304,7 +304,7 @@
  "EnableSecurity/wafw00f": {
   "archived": false,
   "last_commit": "2026-12-04",
-  "stars": 6619
+  "stars": 6627
  },
  "EtherDream/jsproxy": {
   "archived": false,
@@ -315,22 +315,22 @@
   "archived": false,
   "last_commit": "2026-04-08",
   "renamed_to": "ReversecLabs/drozer",
-  "stars": 4661
+  "stars": 4664
  },
  "FabioBaroni/awesome-exploit-development": {
   "archived": false,
   "last_commit": "2016-01-28",
-  "stars": 2125
+  "stars": 2123
  },
  "FallibleInc/security-guide-for-developers": {
   "archived": false,
   "last_commit": "2025-08-30",
-  "stars": 21109
+  "stars": 21110
  },
  "FeeiCN/GSIL": {
   "archived": true,
   "last_commit": "2023-11-28",
-  "stars": 2139
+  "stars": 2137
  },
  "FiloSottile/CVE-2016-2107": {
   "archived": false,
@@ -341,12 +341,12 @@
   "archived": false,
   "last_commit": "2018-04-18",
   "renamed_to": "Shadow2chery/bug-monitor",
-  "stars": 268
+  "stars": 267
  },
  "Funkmyster/awesome-cloud-security": {
   "archived": false,
   "last_commit": "2025-05-20",
-  "stars": 682
+  "stars": 684
  },
  "FutureSharks/rpi-security": {
   "archived": false,
@@ -356,7 +356,7 @@
  "FuzzySecurity/Resource-List": {
   "archived": false,
   "last_commit": "2016-09-02",
-  "stars": 374
+  "stars": 373
  },
  "GDSSecurity/PadBuster": {
   "archived": false,
@@ -366,8 +366,8 @@
  },
  "Gallopsled/pwntools": {
   "archived": false,
-  "last_commit": "2026-11-25",
-  "stars": 13922
+  "last_commit": "2026-12-11",
+  "stars": 13931
  },
  "GaloisInc/macaw": {
   "archived": false,
@@ -397,22 +397,22 @@
  "GrrrDog/Java-Deserialization-Cheat-Sheet": {
   "archived": false,
   "last_commit": "2023-05-26",
-  "stars": 3190
+  "stars": 3189
  },
  "Hack-with-Github/Awesome-Hacking": {
   "archived": false,
   "last_commit": "2026-10-27",
-  "stars": 127550
+  "stars": 128170
  },
  "Hack-with-Github/Free-Security-eBooks": {
   "archived": true,
   "last_commit": "2019-01-20",
-  "stars": 5048
+  "stars": 5052
  },
  "Hack-with-Github/Windows": {
   "archived": true,
   "last_commit": "2016-10-25",
-  "stars": 1819
+  "stars": 1823
  },
  "HatBoy/Pcap-Analyzer": {
   "archived": false,
@@ -431,30 +431,30 @@
  },
  "IBM/adversarial-robustness-toolbox": {
   "archived": false,
-  "last_commit": "2026-11-24",
+  "last_commit": "2026-12-14",
   "renamed_to": "Trusted-AI/adversarial-robustness-toolbox",
-  "stars": 6340
+  "stars": 6353
  },
  "ITI/ICS-Security-Tools": {
   "archived": false,
   "last_commit": "2026-11-01",
-  "stars": 2095
+  "stars": 2096
  },
  "InQuest/awesome-yara": {
   "archived": false,
   "last_commit": "2026-06-15",
   "renamed_to": "pedramamini/awesome-yara",
-  "stars": 4332
+  "stars": 4337
  },
  "JKornev/hidden": {
   "archived": false,
   "last_commit": "2022-07-13",
-  "stars": 2072
+  "stars": 2069
  },
  "JPCERTCC/LogonTracer": {
   "archived": false,
   "last_commit": "2026-08-02",
-  "stars": 3312
+  "stars": 3315
  },
  "JacobReynolds/ssrfDetector": {
   "archived": false,
@@ -469,12 +469,12 @@
  "JnuSimba/LinuxSecNotes": {
   "archived": false,
   "last_commit": "2023-04-03",
-  "stars": 454
+  "stars": 453
  },
  "JnuSimba/MiscSecNotes": {
   "archived": false,
   "last_commit": "2024-09-14",
-  "stars": 919
+  "stars": 920
  },
  "JuxhinDB/OOB-Server": {
   "archived": false,
@@ -494,18 +494,18 @@
  "LandGrey/pydictor": {
   "archived": false,
   "last_commit": "2024-12-05",
-  "stars": 3661
+  "stars": 3660
  },
  "Lissy93/personal-security-checklist": {
   "archived": false,
   "last_commit": "2026-12-01",
-  "stars": 22974
+  "stars": 23039
  },
  "LoRexxar/Cobra-W": {
   "archived": false,
-  "last_commit": "2026-11-23",
+  "last_commit": "2026-12-09",
   "renamed_to": "LoRexxar/Kunlun-M",
-  "stars": 2421
+  "stars": 2423
  },
  "M4ximuss/Powerless": {
   "archived": false,
@@ -515,8 +515,8 @@
  },
  "MISP/MISP": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 6755
+  "last_commit": "2026-12-10",
+  "stars": 6781
  },
  "MISP/misp-taxonomies": {
   "archived": false,
@@ -525,30 +525,30 @@
  },
  "Maikuolan/CIDRAM": {
   "archived": false,
-  "last_commit": "2026-12-04",
+  "last_commit": "2026-12-14",
   "renamed_to": "CIDRAM/CIDRAM",
   "stars": 112
  },
  "Maikuolan/phpMussel": {
   "archived": false,
-  "last_commit": "2026-12-07",
+  "last_commit": "2026-12-09",
   "renamed_to": "phpMussel/phpMussel",
-  "stars": 435
+  "stars": 436
  },
  "Manisso/fsociety": {
   "archived": false,
   "last_commit": "2026-07-21",
-  "stars": 12478
+  "stars": 12489
  },
  "Micropoor/Micro8": {
   "archived": false,
   "last_commit": "2019-03-07",
-  "stars": 18030
+  "stars": 18023
  },
  "Microsoft/perfview": {
   "archived": false,
-  "last_commit": "2026-12-02",
-  "stars": 4791
+  "last_commit": "2026-12-10",
+  "stars": 4795
  },
  "MindMac/IntentFuzzer": {
   "archived": false,
@@ -562,8 +562,8 @@
  },
  "MobSF/Mobile-Security-Framework-MobSF": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 22454
+  "last_commit": "2026-12-13",
+  "stars": 22526
  },
  "MozillaSecurity/dharma": {
   "archived": true,
@@ -578,17 +578,17 @@
  "MozillaSecurity/peach": {
   "archived": true,
   "last_commit": "2020-07-03",
-  "stars": 419
+  "stars": 418
  },
  "Mr-xn/BurpSuite-collections": {
   "archived": false,
   "last_commit": "2026-10-08",
-  "stars": 4006
+  "stars": 4014
  },
  "Mr-xn/Penetration_Testing_POC": {
   "archived": false,
-  "last_commit": "2026-12-06",
-  "stars": 7605
+  "last_commit": "2026-12-14",
+  "stars": 7614
  },
  "MrLuit/EtherScamDB": {
   "archived": false,
@@ -603,17 +603,17 @@
  "Ne0nd0g/merlin": {
   "archived": false,
   "last_commit": "2026-10-15",
-  "stars": 5652
+  "stars": 5653
  },
  "Neo23x0/Loki": {
   "archived": false,
   "last_commit": "2026-01-09",
-  "stars": 3810
+  "stars": 3815
  },
  "Neo23x0/signature-base": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 3093
+  "last_commit": "2026-12-10",
+  "stars": 3101
  },
  "Neohapsis/NeoPI": {
   "archived": false,
@@ -647,7 +647,7 @@
   "archived": false,
   "last_commit": "2025-09-23",
   "renamed_to": "Nextron-Labs/APTSimulator",
-  "stars": 2801
+  "stars": 2800
  },
  "NullHypothesis/exitmap": {
   "archived": true,
@@ -656,30 +656,30 @@
  },
  "OISF/suricata": {
   "archived": false,
-  "last_commit": "2026-12-06",
-  "stars": 6997
+  "last_commit": "2026-12-12",
+  "stars": 7023
  },
  "OTRF/Security-Datasets": {
   "archived": false,
   "last_commit": "2023-09-20",
-  "stars": 1862
+  "stars": 1866
  },
  "OWASP/SecurityShepherd": {
   "archived": false,
   "last_commit": "2026-12-04",
-  "stars": 1472
+  "stars": 1473
  },
  "OWASP/django-DefectDojo": {
   "archived": false,
-  "last_commit": "2026-11-30",
+  "last_commit": "2026-12-11",
   "renamed_to": "DefectDojo/django-DefectDojo",
-  "stars": 5362
+  "stars": 5398
  },
  "OWASP/owasp-mstg": {
   "archived": false,
-  "last_commit": "2026-12-06",
+  "last_commit": "2026-12-12",
   "renamed_to": "OWASP/mastg",
-  "stars": 13401
+  "stars": 13411
  },
  "OlivierLaflamme/Cheatsheet-God": {
   "archived": false,
@@ -688,13 +688,13 @@
  },
  "OpenCTI-Platform/connectors": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 606
+  "last_commit": "2026-12-14",
+  "stars": 608
  },
  "OpenCTI-Platform/opencti": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 10526
+  "last_commit": "2026-12-14",
+  "stars": 10619
  },
  "OpenNetworkingFoundation/DELTA": {
   "archived": false,
@@ -703,14 +703,14 @@
  },
  "OpenSCAP/openscap": {
   "archived": false,
-  "last_commit": "2026-12-03",
-  "stars": 1864
+  "last_commit": "2026-12-10",
+  "stars": 1873
  },
  "OpenSCAP/scap-security-guide": {
   "archived": false,
-  "last_commit": "2026-12-07",
+  "last_commit": "2026-12-14",
   "renamed_to": "ComplianceAsCode/content",
-  "stars": 2868
+  "stars": 2874
  },
  "P1kachu/v0lt": {
   "archived": true,
@@ -725,7 +725,7 @@
  "PaulSec/awesome-sec-talks": {
   "archived": false,
   "last_commit": "2026-02-17",
-  "stars": 4254
+  "stars": 4255
  },
  "Pl4gue/spectre-attack-demo": {
   "archived": false,
@@ -746,7 +746,7 @@
  "PowerShellMafia/PowerSploit": {
   "archived": true,
   "last_commit": "2020-08-17",
-  "stars": 13075
+  "stars": 13072
  },
  "PreOS-Security/awesome-firmware-security": {
   "archived": false,
@@ -761,12 +761,12 @@
  "Qihoo360/mysql-sniffer": {
   "archived": false,
   "last_commit": "2018-05-16",
-  "stars": 863
+  "stars": 861
  },
  "RASSec/A_Scan_Framework": {
   "archived": false,
   "last_commit": "2023-05-15",
-  "stars": 131
+  "stars": 130
  },
  "RUB-SysSec/kAFL": {
   "archived": false,
@@ -780,9 +780,9 @@
  },
  "RandomStorm/DVWA": {
   "archived": false,
-  "last_commit": "2026-11-17",
+  "last_commit": "2026-12-11",
   "renamed_to": "digininja/DVWA",
-  "stars": 14141
+  "stars": 14174
  },
  "RetireJS/grunt-retire": {
   "archived": false,
@@ -792,7 +792,7 @@
  "Ridter/Pentest": {
   "archived": false,
   "last_commit": "2019-04-09",
-  "stars": 545
+  "stars": 544
  },
  "RootUp/BFuzz": {
   "archived": false,
@@ -802,12 +802,12 @@
  "RustyShackleford221/OSCP-Prep": {
   "archived": false,
   "last_commit": "2019-02-04",
-  "stars": 980
+  "stars": 979
  },
  "SECFORCE/SNMP-Brute": {
   "archived": false,
   "last_commit": "2021-09-13",
-  "stars": 333
+  "stars": 334
  },
  "SECFORCE/sparta": {
   "archived": false,
@@ -827,7 +827,7 @@
  "Screetsec/Vegile": {
   "archived": false,
   "last_commit": "2019-09-27",
-  "stars": 755
+  "stars": 754
  },
  "SecWiki/sec-chart": {
   "archived": false,
@@ -836,8 +836,8 @@
  },
  "Security-Onion-Solutions/securityonion": {
   "archived": false,
-  "last_commit": "2026-11-02",
-  "stars": 5047
+  "last_commit": "2026-12-09",
+  "stars": 5057
  },
  "SecurityFTW/cs-suite": {
   "archived": false,
@@ -847,7 +847,7 @@
  "Seezo-io/llm-security-101": {
   "archived": false,
   "last_commit": "2023-10-13",
-  "stars": 172
+  "stars": 173
  },
  "Semmle/SecurityExploits": {
   "archived": true,
@@ -857,27 +857,27 @@
  "Shuffle/Shuffle": {
   "archived": false,
   "last_commit": "2026-11-18",
-  "stars": 2508
+  "stars": 2517
  },
  "SigmaHQ/pySigma": {
   "archived": false,
-  "last_commit": "2026-12-06",
-  "stars": 619
+  "last_commit": "2026-12-10",
+  "stars": 623
  },
  "SigmaHQ/sigma": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 11663
+  "last_commit": "2026-12-10",
+  "stars": 11710
  },
  "SigmaHQ/sigma-cli": {
   "archived": false,
-  "last_commit": "2026-12-05",
-  "stars": 230
+  "last_commit": "2026-12-13",
+  "stars": 232
  },
  "Siguza/ios-resources": {
   "archived": false,
   "last_commit": "2025-05-24",
-  "stars": 1993
+  "stars": 1994
  },
  "SilverMoonSecurity/PassiveFuzzFrameworkOSX": {
   "archived": false,
@@ -892,7 +892,7 @@
  "SkyLined/LocalNetworkScanner": {
   "archived": false,
   "last_commit": "2016-05-27",
-  "stars": 160
+  "stars": 159
  },
  "Slynova-Org/node-fence": {
   "archived": false,
@@ -912,9 +912,9 @@
  },
  "SpiderLabs/ModSecurity": {
   "archived": false,
-  "last_commit": "2026-12-07",
+  "last_commit": "2026-12-14",
   "renamed_to": "owasp-modsecurity/ModSecurity",
-  "stars": 9909
+  "stars": 9916
  },
  "TeamWalrus/Walrus": {
   "archived": true,
@@ -924,7 +924,7 @@
  "Tencent/HaboMalHunter": {
   "archived": false,
   "last_commit": "2019-10-13",
-  "stars": 750
+  "stars": 749
  },
  "TheHive-Project/Cortex-Analyzers": {
   "archived": false,
@@ -939,18 +939,18 @@
  "TheRook/subbrute": {
   "archived": false,
   "last_commit": "2017-02-12",
-  "stars": 3543
+  "stars": 3542
  },
  "ThuCCSLab/Awesome-LM-SSP": {
   "archived": false,
   "last_commit": "2026-09-02",
   "renamed_to": "CryptoAILab/Awesome-LM-SSP",
-  "stars": 2115
+  "stars": 2121
  },
  "TracecatHQ/tracecat": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 3926
+  "last_commit": "2026-12-14",
+  "stars": 3949
  },
  "TryCatchHCF/PacketWhisper": {
   "archived": false,
@@ -960,25 +960,25 @@
  "Tuhinshubhra/CMSeeK": {
   "archived": false,
   "last_commit": "2026-11-16",
-  "stars": 2599
+  "stars": 2597
  },
  "UKHomeOffice/repo-security-scanner": {
   "archived": false,
   "last_commit": "2022-09-01",
   "renamed_to": "techjacker/repo-security-scanner",
-  "stars": 1158
+  "stars": 1159
  },
  "V33RU/IoTSecurity101": {
   "archived": false,
   "last_commit": "2026-10-16",
   "renamed_to": "V33RU/awesome-connected-things-sec",
-  "stars": 3586
+  "stars": 3592
  },
  "VVard0g/ThreatHunter-Playbook": {
   "archived": false,
   "last_commit": "2025-12-30",
   "renamed_to": "OTRF/ThreatHunter-Playbook",
-  "stars": 4737
+  "stars": 4742
  },
  "ValdikSS/billgates-botnet-tracker": {
   "archived": false,
@@ -992,13 +992,13 @@
  },
  "Velocidex/velociraptor": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 4578
+  "last_commit": "2026-12-14",
+  "stars": 4618
  },
  "VerbalExpressions/JSVerbalExpressions": {
   "archived": false,
   "last_commit": "2024-05-16",
-  "stars": 12105
+  "stars": 12103
  },
  "VerbalExpressions/PythonVerbalExpressions": {
   "archived": false,
@@ -1008,7 +1008,7 @@
  "VirusTotal/yara": {
   "archived": false,
   "last_commit": "2026-12-05",
-  "stars": 10096
+  "stars": 10114
  },
  "WallbreakerTeam/TomcatBrute": {
   "archived": false,
@@ -1027,13 +1027,13 @@
  },
  "We5ter/Scanners-Box": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 9261
+  "last_commit": "2026-12-09",
+  "stars": 9275
  },
  "WebGoat/WebGoat": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 9517
+  "last_commit": "2026-12-13",
+  "stars": 9534
  },
  "WebGoat/WebGoat-Legacy": {
   "archived": false,
@@ -1044,13 +1044,13 @@
   "archived": true,
   "last_commit": "2019-12-19",
   "renamed_to": "WireGuard/wireguard-monolithic-historical",
-  "stars": 2318
+  "stars": 2316
  },
  "WithSecureLabs/chainsaw": {
   "archived": false,
-  "last_commit": "2026-11-29",
+  "last_commit": "2026-12-12",
   "renamed_to": "WithSecureOpenSource/chainsaw",
-  "stars": 3769
+  "stars": 3781
  },
  "XcodeGhostSource/XcodeGhost": {
   "archived": false,
@@ -1065,12 +1065,12 @@
  "Xyntax/1000php": {
   "archived": false,
   "last_commit": "2016-07-26",
-  "stars": 1105
+  "stars": 1103
  },
  "Y4er/WebLogic-Shiro-shell": {
   "archived": false,
   "last_commit": "2020-08-25",
-  "stars": 529
+  "stars": 528
  },
  "YJesus/AntiRansom": {
   "archived": false,
@@ -1084,8 +1084,8 @@
  },
  "Yamato-Security/hayabusa": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 3545
+  "last_commit": "2026-12-14",
+  "stars": 3565
  },
  "Yelp/osxcollector": {
   "archived": true,
@@ -1103,7 +1103,7 @@
   "last_commit": "2017-03-13",
   "stars": 53
  },
- "_updated": "2026-12-07",
+ "_updated": "2026-12-14",
  "aatlasis/Chiron": {
   "archived": false,
   "last_commit": "2018-08-03",
@@ -1122,7 +1122,7 @@
  "aboul3la/Sublist3r": {
   "archived": false,
   "last_commit": "2020-07-29",
-  "stars": 11108
+  "stars": 11105
  },
  "abourget/secrets-bridge": {
   "archived": false,
@@ -1142,7 +1142,7 @@
  "ajinabraham/NodeJsScan": {
   "archived": true,
   "last_commit": "2026-09-21",
-  "stars": 2575
+  "stars": 2574
  },
  "aker-gateway/Aker": {
   "archived": false,
@@ -1152,7 +1152,7 @@
  "al0ne/Vxscan": {
   "archived": false,
   "last_commit": "2020-01-02",
-  "stars": 1763
+  "stars": 1762
  },
  "albuch/sbt-dependency-check": {
   "archived": true,
@@ -1162,7 +1162,7 @@
  "alebcay/awesome-shell": {
   "archived": false,
   "last_commit": "2024-02-20",
-  "stars": 38075
+  "stars": 38110
  },
  "alexfrancow/A-Detector": {
   "archived": false,
@@ -1188,7 +1188,7 @@
  "andresriancho/w3af": {
   "archived": false,
   "last_commit": "2020-06-16",
-  "stars": 4915
+  "stars": 4912
  },
  "andrewjkerr/security-cheatsheets": {
   "archived": false,
@@ -1197,14 +1197,14 @@
  },
  "angr/angr": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 9470
+  "last_commit": "2026-12-14",
+  "stars": 9506
  },
  "angryziber/ipscan": {
   "archived": false,
   "last_commit": "2026-11-16",
   "renamed_to": "angryip/ipscan",
-  "stars": 5227
+  "stars": 5255
  },
  "antagon/TCHunt-ng": {
   "archived": false,
@@ -1225,7 +1225,7 @@
  "apsdehal/awesome-ctf": {
   "archived": false,
   "last_commit": "2020-05-18",
-  "stars": 12054
+  "stars": 12062
  },
  "aramosf/recoversqlite": {
   "archived": false,
@@ -1235,21 +1235,21 @@
  "archerysec/archerysec": {
   "archived": false,
   "last_commit": "2024-10-08",
-  "stars": 2476
+  "stars": 2474
  },
  "arthepsy/ssh-audit": {
   "archived": false,
   "last_commit": "2016-11-02",
-  "stars": 2990
+  "stars": 2989
  },
  "ashishb/android-security-awesome": {
   "archived": false,
-  "last_commit": "2026-11-30",
-  "stars": 9884
+  "last_commit": "2026-12-14",
+  "stars": 9903
  },
  "ashishb/osx-and-ios-security-awesome": {
   "archived": false,
-  "last_commit": "2026-11-29",
+  "last_commit": "2026-12-09",
   "stars": 1789
  },
  "atiger77/Dionaea": {
@@ -1260,7 +1260,7 @@
  "atrandys/wireguard": {
   "archived": false,
   "last_commit": "2020-12-19",
-  "stars": 751
+  "stars": 750
  },
  "awhitehatter/mailoney": {
   "archived": false,
@@ -1281,12 +1281,12 @@
  "bad-antics/nullsec": {
   "archived": false,
   "last_commit": "2026-04-16",
-  "stars": 79
+  "stars": 80
  },
  "bad-antics/nullsec-linux": {
   "archived": false,
   "last_commit": "2026-04-17",
-  "stars": 90
+  "stars": 91
  },
  "bad-antics/nullsec-pineapple-suite": {
   "archived": false,
@@ -1296,7 +1296,7 @@
  "bayandin/awesome-awesomeness": {
   "archived": false,
   "last_commit": "2022-03-24",
-  "stars": 33828
+  "stars": 33835
  },
  "bdcht/amoco": {
   "archived": false,
@@ -1306,17 +1306,17 @@
  "beefproject/beef": {
   "archived": false,
   "last_commit": "2026-12-02",
-  "stars": 11116
+  "stars": 11129
  },
  "berzerk0/Probable-Wordlists": {
   "archived": false,
   "last_commit": "2019-12-04",
-  "stars": 9403
+  "stars": 9400
  },
  "bfuzzy/auditd-attack": {
   "archived": false,
   "last_commit": "2018-11-27",
-  "stars": 826
+  "stars": 825
  },
  "bhdresh/Dejavu": {
   "archived": false,
@@ -1326,27 +1326,27 @@
  "biggiesmallsAG/nightHawkResponse": {
   "archived": false,
   "last_commit": "2019-11-20",
-  "stars": 607
+  "stars": 606
  },
  "binux/pyspider": {
   "archived": true,
   "last_commit": "2020-08-02",
-  "stars": 16740
+  "stars": 16733
  },
  "bit4woo/python_sec": {
   "archived": false,
   "last_commit": "2020-08-06",
-  "stars": 1350
+  "stars": 1349
  },
  "blaCCkHatHacEEkr/PENTESTING-BIBLE": {
   "archived": false,
   "last_commit": "2023-02-23",
-  "stars": 14042
+  "stars": 14045
  },
  "blackye/webdirdig": {
   "archived": false,
   "last_commit": "2018-01-08",
-  "stars": 127
+  "stars": 126
  },
  "bloodzer0/Enterprise_Security_Build--Open_Source": {
   "archived": false,
@@ -1356,7 +1356,7 @@
  "bloodzer0/ossa": {
   "archived": false,
   "last_commit": "2019-07-09",
-  "stars": 939
+  "stars": 936
  },
  "bndw/pick": {
   "archived": true,
@@ -1388,7 +1388,7 @@
   "archived": false,
   "last_commit": "2022-07-06",
   "renamed_to": "w-digital-scanner/w13scan",
-  "stars": 1935
+  "stars": 1934
  },
  "boy-hack/w8fuckcdn": {
   "archived": false,
@@ -1399,7 +1399,7 @@
   "archived": false,
   "last_commit": "2019-09-10",
   "renamed_to": "w-digital-scanner/w9scan",
-  "stars": 1133
+  "stars": 1132
  },
  "brianlam38/Sec-Cheatsheets": {
   "archived": false,
@@ -1409,12 +1409,12 @@
  "brianlam38/Sec-Dump": {
   "archived": false,
   "last_commit": "2018-02-02",
-  "stars": 14
+  "stars": 15
  },
  "brianwrf/hackUtils": {
   "archived": false,
   "last_commit": "2016-09-06",
-  "stars": 518
+  "stars": 517
  },
  "bro/bro": {
   "archived": true,
@@ -1424,27 +1424,27 @@
  "bugsafe/WeReport": {
   "archived": false,
   "last_commit": "2022-11-09",
-  "stars": 92
+  "stars": 91
  },
  "burntmybagel/OSCP-Prep": {
   "archived": false,
   "last_commit": "2020-06-01",
-  "stars": 502
+  "stars": 503
  },
  "byt3bl33d3r/MITMf": {
   "archived": true,
   "last_commit": "2018-08-28",
-  "stars": 3642
+  "stars": 3639
  },
  "byt3bl33d3r/gcat": {
   "archived": true,
   "last_commit": "2018-11-16",
-  "stars": 1348
+  "stars": 1347
  },
  "c0ny1/upload-labs": {
   "archived": false,
   "last_commit": "2020-01-15",
-  "stars": 4202
+  "stars": 4205
  },
  "c0ny1/vulstudy": {
   "archived": false,
@@ -1454,28 +1454,28 @@
  "caesar0301/awesome-pcaptools": {
   "archived": false,
   "last_commit": "2025-09-03",
-  "stars": 3450
+  "stars": 3455
  },
  "capitalone/cloud-custodian": {
   "archived": false,
-  "last_commit": "2026-12-04",
+  "last_commit": "2026-12-14",
   "renamed_to": "cloud-custodian/cloud-custodian",
-  "stars": 6122
+  "stars": 6129
  },
  "carpedm20/awesome-hacking": {
   "archived": false,
   "last_commit": "2023-12-06",
-  "stars": 17654
+  "stars": 17693
  },
  "certtools/intelmq": {
   "archived": false,
   "last_commit": "2026-04-24",
-  "stars": 1145
+  "stars": 1146
  },
  "chaitin/cloudwalker": {
   "archived": false,
   "last_commit": "2022-12-14",
-  "stars": 672
+  "stars": 671
  },
  "chaitin/veinmind-tools": {
   "archived": false,
@@ -1485,7 +1485,7 @@
  "chaitin/xray": {
   "archived": false,
   "last_commit": "2024-08-16",
-  "stars": 11801
+  "stars": 11804
  },
  "charlesportwoodii/libsodium-uwp": {
   "archived": false,
@@ -1495,11 +1495,11 @@
  "chawins/llm-sp": {
   "archived": false,
   "last_commit": "2025-06-08",
-  "stars": 589
+  "stars": 588
  },
  "chef/inspec": {
   "archived": false,
-  "last_commit": "2026-11-27",
+  "last_commit": "2026-12-14",
   "renamed_to": "inspec/inspec",
   "stars": 3107
  },
@@ -1511,12 +1511,12 @@
  "cisco-sas/katnip": {
   "archived": false,
   "last_commit": "2019-02-01",
-  "stars": 80
+  "stars": 79
  },
  "cisco/joy": {
   "archived": true,
   "last_commit": "2019-11-08",
-  "stars": 1366
+  "stars": 1367
  },
  "ciscocsirt/malspider": {
   "archived": false,
@@ -1532,7 +1532,7 @@
   "archived": false,
   "last_commit": "2018-12-05",
   "renamed_to": "DNFWAH/DNFWAH",
-  "stars": 463
+  "stars": 462
  },
  "clawoflight/aursec": {
   "archived": true,
@@ -1542,28 +1542,28 @@
  "client9/libinjection": {
   "archived": false,
   "last_commit": "2018-03-12",
-  "stars": 1028
+  "stars": 1026
  },
  "cliffe/secgen": {
   "archived": false,
-  "last_commit": "2026-12-04",
-  "stars": 2808
+  "last_commit": "2026-12-14",
+  "stars": 2809
  },
  "cloudflare/boringtun": {
   "archived": false,
   "last_commit": "2026-06-15",
-  "stars": 7292
+  "stars": 7297
  },
  "cloudflare/flan": {
   "archived": true,
   "last_commit": "2024-09-20",
-  "stars": 4152
+  "stars": 4150
  },
  "cloudsploit/scans": {
   "archived": false,
   "last_commit": "2026-09-22",
   "renamed_to": "aquasecurity/cloudsploit",
-  "stars": 3791
+  "stars": 3793
  },
  "clymb3r/PowerShell": {
   "archived": false,
@@ -1592,8 +1592,8 @@
  },
  "codeling/bfstop": {
   "archived": false,
-  "last_commit": "2026-12-02",
-  "stars": 39
+  "last_commit": "2026-12-11",
+  "stars": 41
  },
  "codingo/Reconnoitre": {
   "archived": false,
@@ -1608,7 +1608,7 @@
  "coreb1t/awesome-pentest-cheat-sheets": {
   "archived": true,
   "last_commit": "2024-02-16",
-  "stars": 4407
+  "stars": 4409
  },
  "countercept/snake": {
   "archived": false,
@@ -1618,8 +1618,8 @@
  },
  "cowrie/cowrie": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 6774
+  "last_commit": "2026-12-14",
+  "stars": 6795
  },
  "cr0hn/enteletaor": {
   "archived": false,
@@ -1634,7 +1634,7 @@
  "crowdsecurity/crowdsec": {
   "archived": false,
   "last_commit": "2026-12-04",
-  "stars": 15967
+  "stars": 16090
  },
  "csirtgadgets/bearded-avenger": {
   "archived": true,
@@ -1654,7 +1654,7 @@
  "cuckoosandbox/cuckoo": {
   "archived": true,
   "last_commit": "2021-04-26",
-  "stars": 5956
+  "stars": 5953
  },
  "cybermaggedon/cyberprobe": {
   "archived": false,
@@ -1668,13 +1668,13 @@
  },
  "danielmiessler/SecLists": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 75183
+  "last_commit": "2026-12-14",
+  "stars": 75326
  },
  "darryllane/Bluto": {
   "archived": false,
   "last_commit": "2020-05-12",
-  "stars": 673
+  "stars": 672
  },
  "dchrastil/ScrapedIn": {
   "archived": false,
@@ -1694,12 +1694,12 @@
  "decalage2/oletools": {
   "archived": false,
   "last_commit": "2026-01-26",
-  "stars": 3461
+  "stars": 3467
  },
  "delvelabs/vane": {
   "archived": true,
   "last_commit": "2019-08-23",
-  "stars": 210
+  "stars": 209
  },
  "demi6od/ChromeFuzzer": {
   "archived": false,
@@ -1708,8 +1708,8 @@
  },
  "demisto/content": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 1326
+  "last_commit": "2026-12-14",
+  "stars": 1327
  },
  "demisto/content-docs": {
   "archived": false,
@@ -1718,12 +1718,12 @@
  },
  "demisto/demisto-sdk": {
   "archived": false,
-  "last_commit": "2026-12-07",
+  "last_commit": "2026-12-14",
   "stars": 90
  },
  "demisto/dockerfiles": {
   "archived": false,
-  "last_commit": "2026-12-07",
+  "last_commit": "2026-12-14",
   "stars": 90
  },
  "dendisuhubdy/meltdown": {
@@ -1740,12 +1740,12 @@
  "desaster/kippo": {
   "archived": false,
   "last_commit": "2023-08-26",
-  "stars": 1717
+  "stars": 1718
  },
  "detailyang/awesome-cheatsheet": {
   "archived": false,
   "last_commit": "2026-11-05",
-  "stars": 8714
+  "stars": 8727
  },
  "dev-sec/chef-nginx-hardening": {
   "archived": false,
@@ -1759,23 +1759,23 @@
  },
  "dev-sec/chef-windows-hardening": {
   "archived": false,
-  "last_commit": "2026-11-26",
-  "stars": 107
+  "last_commit": "2026-12-14",
+  "stars": 108
  },
  "dev-sec/linux-baseline": {
   "archived": false,
   "last_commit": "2026-09-17",
-  "stars": 884
+  "stars": 888
  },
  "dev-sec/mysql-baseline": {
   "archived": false,
   "last_commit": "2023-11-12",
-  "stars": 63
+  "stars": 64
  },
  "devsecops/awesome-devsecops": {
   "archived": false,
   "last_commit": "2021-10-20",
-  "stars": 5528
+  "stars": 5531
  },
  "devsecops/bootcamp": {
   "archived": false,
@@ -1786,12 +1786,12 @@
   "archived": false,
   "last_commit": "2026-08-11",
   "renamed_to": "ReFirmLabs/binwalk",
-  "stars": 14775
+  "stars": 14797
  },
  "dfir-iris/iris-web": {
   "archived": false,
   "last_commit": "2026-09-23",
-  "stars": 1658
+  "stars": 1670
  },
  "dhn/OSCE": {
   "archived": false,
@@ -1816,7 +1816,7 @@
  "djadmin/awesome-bug-bounty": {
   "archived": false,
   "last_commit": "2026-03-07",
-  "stars": 6006
+  "stars": 6019
  },
  "djformby/GRFICS": {
   "archived": false,
@@ -1830,8 +1830,8 @@
  },
  "dradis/dradis-ce": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 851
+  "last_commit": "2026-12-14",
+  "stars": 853
  },
  "dropbox/llm-security": {
   "archived": false,
@@ -1840,9 +1840,9 @@
  },
  "dtag-dev-sec/tpotce": {
   "archived": false,
-  "last_commit": "2026-11-19",
+  "last_commit": "2026-12-11",
   "renamed_to": "telekom-security/tpotce",
-  "stars": 9823
+  "stars": 9850
  },
  "dunglas/DunglasAngularCsrfBundle": {
   "archived": true,
@@ -1861,8 +1861,8 @@
  },
  "elastic/detection-rules": {
   "archived": false,
-  "last_commit": "2026-12-05",
-  "stars": 3031
+  "last_commit": "2026-12-14",
+  "stars": 3045
  },
  "ele7enxxh/android-afl": {
   "archived": false,
@@ -1876,7 +1876,7 @@
  },
  "elkarbackup/elkarbackup": {
   "archived": false,
-  "last_commit": "2026-03-03",
+  "last_commit": "2026-12-14",
   "stars": 420
  },
  "emirozer/nixarmor": {
@@ -1897,23 +1897,23 @@
  "enaqx/awesome-pentest": {
   "archived": false,
   "last_commit": "2026-07-25",
-  "stars": 27938
+  "stars": 27996
  },
  "eolinker/GoKu-API-Gateway": {
   "archived": false,
   "last_commit": "2022-08-11",
   "renamed_to": "eolinker/goku_lite",
-  "stars": 3117
+  "stars": 3115
  },
  "epinna/tplmap": {
   "archived": false,
   "last_commit": "2022-02-06",
-  "stars": 4221
+  "stars": 4223
  },
  "erevus-cn/pocscan": {
   "archived": false,
   "last_commit": "2025-07-01",
-  "stars": 517
+  "stars": 515
  },
  "evilcos/xssor": {
   "archived": false,
@@ -1923,7 +1923,7 @@
  "evyatarmeged/Raccoon": {
   "archived": false,
   "last_commit": "2025-06-10",
-  "stars": 4085
+  "stars": 4086
  },
  "exploitprotocol/mobile-security-wiki": {
   "archived": false,
@@ -1939,28 +1939,28 @@
   "archived": true,
   "last_commit": "2018-09-14",
   "renamed_to": "facebookarchive/fbctf",
-  "stars": 6534
+  "stars": 6532
  },
  "facebook/osquery": {
   "archived": false,
-  "last_commit": "2026-12-03",
+  "last_commit": "2026-12-14",
   "renamed_to": "osquery/osquery",
-  "stars": 23838
+  "stars": 23874
  },
  "falcosecurity/falco": {
   "archived": false,
-  "last_commit": "2026-12-03",
-  "stars": 9668
+  "last_commit": "2026-12-09",
+  "stars": 9694
  },
  "fatedier/frp": {
   "archived": false,
-  "last_commit": "2026-12-01",
-  "stars": 111066
+  "last_commit": "2026-12-14",
+  "stars": 111225
  },
  "find-sec-bugs/find-sec-bugs": {
   "archived": false,
   "last_commit": "2026-11-03",
-  "stars": 2454
+  "stars": 2455
  },
  "firebug/firebug": {
   "archived": false,
@@ -1969,13 +1969,13 @@
  },
  "firecracker-microvm/firecracker": {
   "archived": false,
-  "last_commit": "2026-12-04",
-  "stars": 38393
+  "last_commit": "2026-12-10",
+  "stars": 38491
  },
  "firesunCN/BlueLotus_XSSReceiver": {
   "archived": false,
   "last_commit": "2022-05-23",
-  "stars": 1625
+  "stars": 1624
  },
  "fjserna/CVE-2015-7547": {
   "archived": false,
@@ -1985,17 +1985,17 @@
  "flipkart-incubator/Astra": {
   "archived": false,
   "last_commit": "2024-05-21",
-  "stars": 2678
+  "stars": 2677
  },
  "fofapro/vulfocus": {
   "archived": false,
   "last_commit": "2025-09-09",
-  "stars": 3506
+  "stars": 3503
  },
  "foospidy/payloads": {
   "archived": false,
   "last_commit": "2021-04-22",
-  "stars": 4013
+  "stars": 4011
  },
  "forcesunseen/llm-hackers-handbook": {
   "archived": false,
@@ -2005,7 +2005,7 @@
  "forter/security-101-for-saas-startups": {
   "archived": false,
   "last_commit": "2026-12-02",
-  "stars": 4660
+  "stars": 4659
  },
  "foxglovesec/JavaUnserializeExploits": {
   "archived": false,
@@ -2025,8 +2025,8 @@
  },
  "frida/frida": {
   "archived": false,
-  "last_commit": "2026-12-04",
-  "stars": 23183
+  "last_commit": "2026-12-10",
+  "stars": 23246
  },
  "frizb/Bypassing-Web-Application-Firewalls": {
   "archived": false,
@@ -2036,12 +2036,12 @@
  "frohoff/ysoserial": {
   "archived": false,
   "last_commit": "2025-12-04",
-  "stars": 9123
+  "stars": 9127
  },
  "future-architect/vuls": {
   "archived": false,
   "last_commit": "2026-12-04",
-  "stars": 12380
+  "stars": 12394
  },
  "fuzzing/MFFA": {
   "archived": false,
@@ -2056,7 +2056,7 @@
  "fuzzitdev/jsfuzz": {
   "archived": true,
   "last_commit": "2020-07-10",
-  "stars": 607
+  "stars": 606
  },
  "ganliuzhuo/Sebug": {
   "archived": false,
@@ -2067,7 +2067,7 @@
  "ganlvtech/down_52pojie_cn": {
   "archived": false,
   "last_commit": "2019-05-14",
-  "stars": 2833
+  "stars": 2832
  },
  "gbrindisi/wordpot": {
   "archived": false,
@@ -2076,13 +2076,13 @@
  },
  "gchq/CyberChef": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 36686
+  "last_commit": "2026-12-14",
+  "stars": 36745
  },
  "gentilkiwi/mimikatz": {
   "archived": false,
-  "last_commit": "2026-11-29",
-  "stars": 22017
+  "last_commit": "2026-12-12",
+  "stars": 22039
  },
  "gh0stkey/DoraBox": {
   "archived": true,
@@ -2094,7 +2094,7 @@
   "archived": false,
   "last_commit": "2026-03-11",
   "renamed_to": "DockerSecurityPlayground/DSP",
-  "stars": 643
+  "stars": 644
  },
  "goldshtn/etrace": {
   "archived": false,
@@ -2109,17 +2109,17 @@
  "goodwithtech/dockle": {
   "archived": false,
   "last_commit": "2026-12-01",
-  "stars": 3298
+  "stars": 3306
  },
  "google/AFL": {
   "archived": true,
   "last_commit": "2021-06-08",
-  "stars": 4205
+  "stars": 4203
  },
  "google/clusterfuzz": {
   "archived": false,
-  "last_commit": "2026-12-03",
-  "stars": 5645
+  "last_commit": "2026-12-14",
+  "stars": 5647
  },
  "google/fuzzer-test-suite": {
   "archived": true,
@@ -2129,7 +2129,7 @@
  "google/google-ctf": {
   "archived": false,
   "last_commit": "2026-11-16",
-  "stars": 5068
+  "stars": 5070
  },
  "google/grr": {
   "archived": false,
@@ -2139,27 +2139,27 @@
  "google/honggfuzz": {
   "archived": false,
   "last_commit": "2026-09-25",
-  "stars": 3419
+  "stars": 3420
  },
  "google/oss-fuzz": {
   "archived": false,
-  "last_commit": "2026-12-03",
-  "stars": 13005
+  "last_commit": "2026-12-14",
+  "stars": 13024
  },
  "google/syzkaller": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 6429
+  "last_commit": "2026-12-14",
+  "stars": 6436
  },
  "google/timesketch": {
   "archived": false,
   "last_commit": "2026-11-26",
-  "stars": 3469
+  "stars": 3483
  },
  "google/tsunami-security-scanner": {
   "archived": false,
   "last_commit": "2026-11-16",
-  "stars": 8637
+  "stars": 8641
  },
  "google/vulncode-db": {
   "archived": true,
@@ -2179,22 +2179,22 @@
  "googleprojectzero/domato": {
   "archived": false,
   "last_commit": "2024-11-26",
-  "stars": 1788
+  "stars": 1786
  },
  "googleprojectzero/fuzzilli": {
   "archived": false,
-  "last_commit": "2026-12-04",
-  "stars": 2406
+  "last_commit": "2026-12-14",
+  "stars": 2413
  },
  "googleprojectzero/winafl": {
   "archived": false,
   "last_commit": "2026-03-13",
-  "stars": 2629
+  "stars": 2633
  },
  "govolution/avet": {
   "archived": false,
   "last_commit": "2025-04-23",
-  "stars": 1765
+  "stars": 1764
  },
  "gradiuscypher/infosec_getting_started": {
   "archived": false,
@@ -2209,7 +2209,7 @@
  "grandideastudio/jtagulator": {
   "archived": false,
   "last_commit": "2026-09-02",
-  "stars": 829
+  "stars": 830
  },
  "grayddq/GScan": {
   "archived": false,
@@ -2219,12 +2219,12 @@
  "grayddq/PublicMonitors": {
   "archived": false,
   "last_commit": "2020-01-02",
-  "stars": 607
+  "stars": 606
  },
  "greshake/llm-security": {
   "archived": false,
   "last_commit": "2025-07-17",
-  "stars": 2156
+  "stars": 2158
  },
  "gstarnberger/uncompyle": {
   "archived": true,
@@ -2234,7 +2234,7 @@
  "guyoung/CaptfEncoder": {
   "archived": false,
   "last_commit": "2023-10-16",
-  "stars": 1301
+  "stars": 1300
  },
  "h4ck0ne/security_circle_2017": {
   "archived": false,
@@ -2244,17 +2244,17 @@
  "hackgnar/ble_ctf": {
   "archived": false,
   "last_commit": "2026-08-07",
-  "stars": 796
+  "stars": 797
  },
  "hacklcx/HFish": {
   "archived": false,
   "last_commit": "2026-03-13",
-  "stars": 4563
+  "stars": 4562
  },
  "hahwul/WebHackersWeapons": {
   "archived": false,
   "last_commit": "2026-09-07",
-  "stars": 5213
+  "stars": 5218
  },
  "hakbot/hakbot-origin-controller": {
   "archived": true,
@@ -2285,7 +2285,7 @@
  "hellerve/programming-talks": {
   "archived": false,
   "last_commit": "2026-10-15",
-  "stars": 7371
+  "stars": 7372
  },
  "henshin/filebuster": {
   "archived": false,
@@ -2295,22 +2295,22 @@
  "hhyo/Archery": {
   "archived": false,
   "last_commit": "2026-11-25",
-  "stars": 7104
+  "stars": 7111
  },
  "hongriSec/Web-Security-Attack": {
   "archived": false,
   "last_commit": "2019-12-20",
-  "stars": 954
+  "stars": 952
  },
  "hslatman/awesome-industrial-control-system-security": {
   "archived": false,
   "last_commit": "2025-10-10",
-  "stars": 2058
+  "stars": 2059
  },
  "hslatman/awesome-threat-intelligence": {
   "archived": false,
   "last_commit": "2026-10-30",
-  "stars": 10927
+  "stars": 10944
  },
  "hunter-ht-2018/ptfuzzer": {
   "archived": false,
@@ -2336,7 +2336,7 @@
  "iamcryptoki/snowden-archive": {
   "archived": false,
   "last_commit": "2020-01-14",
-  "stars": 1447
+  "stars": 1446
  },
  "ihack4falafel/OSCE": {
   "archived": false,
@@ -2351,7 +2351,7 @@
  "ilmila/J2EEScan": {
   "archived": false,
   "last_commit": "2025-10-29",
-  "stars": 679
+  "stars": 678
  },
  "im-bug/BlockChain-Security-List": {
   "archived": false,
@@ -2362,22 +2362,22 @@
   "archived": false,
   "last_commit": "2026-11-03",
   "renamed_to": "MikeChongCan/scylla",
-  "stars": 4018
+  "stars": 4020
  },
  "infosec-au/altdns": {
   "archived": false,
   "last_commit": "2025-01-09",
-  "stars": 2512
+  "stars": 2513
  },
  "infosecB/awesome-detection-engineering": {
   "archived": false,
   "last_commit": "2026-11-23",
-  "stars": 1411
+  "stars": 1417
  },
  "infoslack/awesome-web-hacking": {
   "archived": false,
   "last_commit": "2026-10-29",
-  "stars": 7381
+  "stars": 7386
  },
  "insanitybit/grapl": {
   "archived": true,
@@ -2425,12 +2425,12 @@
   "archived": false,
   "last_commit": "2026-05-30",
   "renamed_to": "jaredthecoder/awesome-vehicle-security",
-  "stars": 4814
+  "stars": 4824
  },
  "jaredthecoder/awesome-vehicle-security": {
   "archived": false,
   "last_commit": "2026-05-30",
-  "stars": 4814
+  "stars": 4824
  },
  "jatrost/awesome-detection-rules": {
   "archived": false,
@@ -2446,7 +2446,7 @@
   "archived": false,
   "last_commit": "2020-05-10",
   "renamed_to": "jeffzh3ng/fuxi",
-  "stars": 1344
+  "stars": 1341
  },
  "jeremylong/DependencyCheck": {
   "archived": true,
@@ -2456,12 +2456,12 @@
  "jgamblin/CarHackingTools": {
   "archived": true,
   "last_commit": "2023-05-07",
-  "stars": 984
+  "stars": 986
  },
  "jiansiting/Decryption-Tools": {
   "archived": false,
   "last_commit": "2019-06-17",
-  "stars": 957
+  "stars": 956
  },
  "jiayy/android_vuln_poc-exp": {
   "archived": false,
@@ -2476,23 +2476,23 @@
  "jivoi/awesome-ml-for-cybersecurity": {
   "archived": false,
   "last_commit": "2024-04-11",
-  "stars": 9611
+  "stars": 9618
  },
  "jivoi/awesome-osint": {
   "archived": false,
-  "last_commit": "2026-11-29",
-  "stars": 31675
+  "last_commit": "2026-12-14",
+  "stars": 31880
  },
  "jkbrzt/httpie": {
   "archived": false,
   "last_commit": "2024-12-17",
   "renamed_to": "httpie/cli",
-  "stars": 38828
+  "stars": 38760
  },
  "joaomatosf/jexboss": {
   "archived": false,
   "last_commit": "2017-03-28",
-  "stars": 2523
+  "stars": 2522
  },
  "joarleymoraes/net_guard": {
   "archived": false,
@@ -2502,17 +2502,17 @@
  "joe-shenouda/awesome-cyber-skills": {
   "archived": false,
   "last_commit": "2026-11-30",
-  "stars": 4841
+  "stars": 4856
  },
  "jofpin/trape": {
   "archived": false,
   "last_commit": "2021-06-20",
-  "stars": 9094
+  "stars": 9100
  },
  "jopohl/urh": {
   "archived": true,
   "last_commit": "2025-12-19",
-  "stars": 12644
+  "stars": 12646
  },
  "jordan-wright/elastichoney": {
   "archived": false,
@@ -2522,7 +2522,7 @@
  "jtpereyda/boofuzz": {
   "archived": false,
   "last_commit": "2026-09-21",
-  "stars": 2378
+  "stars": 2376
  },
  "julienbedard/browsersploit": {
   "archived": false,
@@ -2532,12 +2532,12 @@
  "juliocesarfort/public-pentesting-reports": {
   "archived": false,
   "last_commit": "2026-06-07",
-  "stars": 9855
+  "stars": 9865
  },
  "jweny/pocassist": {
   "archived": true,
   "last_commit": "2023-10-30",
-  "stars": 1432
+  "stars": 1430
  },
  "jzadeh/chiron-elk": {
   "archived": false,
@@ -2556,13 +2556,13 @@
  },
  "kai5263499/awesome-container-security": {
   "archived": false,
-  "last_commit": "2026-11-29",
+  "last_commit": "2026-12-09",
   "stars": 254
  },
  "kbandla/APTnotes": {
   "archived": false,
   "last_commit": "2024-01-01",
-  "stars": 3675
+  "stars": 3673
  },
  "keithjjones/visualize_logs": {
   "archived": false,
@@ -2572,7 +2572,7 @@
  "kevthehermit/RATDecoders": {
   "archived": false,
   "last_commit": "2021-09-19",
-  "stars": 1120
+  "stars": 1119
  },
  "khalilbijjou/WAFNinja": {
   "archived": false,
@@ -2597,12 +2597,12 @@
  "knownsec/KCon": {
   "archived": false,
   "last_commit": "2026-11-03",
-  "stars": 4652
+  "stars": 4654
  },
  "knownsec/Pocsuite": {
   "archived": false,
   "last_commit": "2019-09-11",
-  "stars": 1810
+  "stars": 1809
  },
  "knownsec/RD_Checklist": {
   "archived": false,
@@ -2616,8 +2616,8 @@
  },
  "koalaman/shellcheck": {
   "archived": false,
-  "last_commit": "2026-12-03",
-  "stars": 40434
+  "last_commit": "2026-12-09",
+  "stars": 40456
  },
  "kolide/kolide-quickstart": {
   "archived": true,
@@ -2627,7 +2627,7 @@
  "korcankaraokcu/PINCE": {
   "archived": false,
   "last_commit": "2026-09-18",
-  "stars": 3165
+  "stars": 3167
  },
  "kotobukki/BigDataAudit": {
   "archived": true,
@@ -2644,24 +2644,24 @@
  "l3m0n/pentest_study": {
   "archived": false,
   "last_commit": "2016-04-08",
-  "stars": 3048
+  "stars": 3050
  },
  "l3m0n/pentest_tools": {
   "archived": false,
   "last_commit": "2019-01-22",
-  "stars": 625
+  "stars": 624
  },
  "lalithr95/API-fuzzer": {
   "archived": false,
   "last_commit": "2017-07-16",
   "renamed_to": "Fuzzapi/API-fuzzer",
-  "stars": 409
+  "stars": 408
  },
  "lalithr95/fuzzapi": {
   "archived": true,
   "last_commit": "2020-11-21",
   "renamed_to": "Fuzzapi/fuzzapi",
-  "stars": 662
+  "stars": 663
  },
  "lazywinadmin/Monitor-ADGroupMembership": {
   "archived": false,
@@ -2682,7 +2682,7 @@
  "lietdai/doom": {
   "archived": false,
   "last_commit": "2015-12-01",
-  "stars": 134
+  "stars": 133
  },
  "lightbulb-framework/lightbulb-framework": {
   "archived": false,
@@ -2692,17 +2692,17 @@
  "lijiejie/BBScan": {
   "archived": false,
   "last_commit": "2024-12-31",
-  "stars": 2371
+  "stars": 2369
  },
  "lijiejie/GitHack": {
   "archived": false,
   "last_commit": "2022-05-09",
-  "stars": 3585
+  "stars": 3583
  },
  "lijiejie/ds_store_exp": {
   "archived": false,
   "last_commit": "2022-06-16",
-  "stars": 1739
+  "stars": 1738
  },
  "lijiejie/htpwdScan": {
   "archived": false,
@@ -2712,7 +2712,7 @@
  "lijiejie/subDomainsBrute": {
   "archived": false,
   "last_commit": "2022-09-15",
-  "stars": 3620
+  "stars": 3616
  },
  "linkedin/qark": {
   "archived": false,
@@ -2727,7 +2727,7 @@
  "lk-geimfari/awesomo": {
   "archived": false,
   "last_commit": "2026-10-26",
-  "stars": 9984
+  "stars": 9991
  },
  "lmy375/awesome-vmp": {
   "archived": true,
@@ -2742,7 +2742,7 @@
  "longld/peda": {
   "archived": false,
   "last_commit": "2021-01-03",
-  "stars": 6171
+  "stars": 6173
  },
  "lukebaggett/dnscat2-powershell": {
   "archived": true,
@@ -2767,7 +2767,7 @@
  "m4rco-/dorothy2": {
   "archived": false,
   "last_commit": "2015-01-18",
-  "stars": 195
+  "stars": 197
  },
  "maK-/parameth": {
   "archived": true,
@@ -2797,7 +2797,7 @@
  "marco-lancini/goscan": {
   "archived": false,
   "last_commit": "2020-08-21",
-  "stars": 1037
+  "stars": 1035
  },
  "matiasinsaurralde/evilredis": {
   "archived": false,
@@ -2806,8 +2806,8 @@
  },
  "maurosoria/dirsearch": {
   "archived": false,
-  "last_commit": "2026-12-04",
-  "stars": 15152
+  "last_commit": "2026-12-14",
+  "stars": 15169
  },
  "mazen160/struts-pwn_CVE-2018-11776": {
   "archived": false,
@@ -2821,8 +2821,8 @@
  },
  "mcginty/snow": {
   "archived": false,
-  "last_commit": "2026-12-03",
-  "stars": 1126
+  "last_commit": "2026-12-09",
+  "stars": 1132
  },
  "mebjas/CSRF-Protector-PHP": {
   "archived": false,
@@ -2832,12 +2832,12 @@
  "meirwah/awesome-incident-response": {
   "archived": false,
   "last_commit": "2026-11-26",
-  "stars": 9640
+  "stars": 9663
  },
  "meta-llama/PurpleLlama": {
   "archived": false,
-  "last_commit": "2026-12-04",
-  "stars": 4507
+  "last_commit": "2026-12-08",
+  "stars": 4520
  },
  "metac0rtex/GitHarvester": {
   "archived": false,
@@ -2851,14 +2851,14 @@
  },
  "micheloosterhof/cowrie": {
   "archived": false,
-  "last_commit": "2026-12-07",
+  "last_commit": "2026-12-14",
   "renamed_to": "cowrie/cowrie",
-  "stars": 6774
+  "stars": 6795
  },
  "miguelgrinberg/Flask-HTTPAuth": {
   "archived": false,
   "last_commit": "2026-08-29",
-  "stars": 1290
+  "stars": 1289
  },
  "mike01/pypacker": {
   "archived": false,
@@ -2872,29 +2872,29 @@
  },
  "mitchellkrogza/apache-ultimate-bad-bot-blocker": {
   "archived": false,
-  "last_commit": "2026-12-06",
-  "stars": 994
+  "last_commit": "2026-12-14",
+  "stars": 995
  },
  "mitre-attack/attack-navigator": {
   "archived": false,
   "last_commit": "2026-12-03",
-  "stars": 2525
+  "stars": 2531
  },
  "mitre/caldera": {
   "archived": false,
-  "last_commit": "2026-12-01",
+  "last_commit": "2026-12-10",
   "renamed_to": "apache/caldera",
-  "stars": 7615
+  "stars": 7630
  },
  "mitre/cti": {
   "archived": false,
   "last_commit": "2026-11-05",
-  "stars": 2177
+  "stars": 2178
  },
  "momosecurity/aswan": {
   "archived": false,
   "last_commit": "2021-06-15",
-  "stars": 3040
+  "stars": 3039
  },
  "mozilla-services/GitHub-Audit": {
   "archived": true,
@@ -2904,7 +2904,7 @@
  "mozilla/MozDef": {
   "archived": true,
   "last_commit": "2021-11-02",
-  "stars": 2155
+  "stars": 2153
  },
  "mozilla/mig": {
   "archived": true,
@@ -2913,14 +2913,14 @@
  },
  "mre/awesome-static-analysis": {
   "archived": false,
-  "last_commit": "2026-12-03",
+  "last_commit": "2026-12-14",
   "renamed_to": "analysis-tools-dev/static-analysis",
-  "stars": 14943
+  "stars": 14965
  },
  "msoedov/agentic_security": {
   "archived": false,
-  "last_commit": "2026-12-02",
-  "stars": 2065
+  "last_commit": "2026-12-14",
+  "stars": 2072
  },
  "mthbernardes/ARTLAS": {
   "archived": false,
@@ -2930,7 +2930,7 @@
  "mushorg/conpot": {
   "archived": false,
   "last_commit": "2026-12-04",
-  "stars": 1558
+  "stars": 1557
  },
  "mushorg/glastopf": {
   "archived": false,
@@ -2968,7 +2968,7 @@
  "n0tr00t/Sreg": {
   "archived": false,
   "last_commit": "2019-10-31",
-  "stars": 1248
+  "stars": 1246
  },
  "nairuzabulhul/RoadMap": {
   "archived": false,
@@ -2994,7 +2994,7 @@
  "nebgnahz/awesome-iot-hacks": {
   "archived": false,
   "last_commit": "2019-06-02",
-  "stars": 2451
+  "stars": 2452
  },
  "needmorecowbell/Hamburglar": {
   "archived": false,
@@ -3005,7 +3005,7 @@
   "archived": false,
   "last_commit": "2018-09-24",
   "renamed_to": "lucasjacks0n/EggShell",
-  "stars": 1779
+  "stars": 1781
  },
  "netxfly/xsec-proxy-scanner": {
   "archived": false,
@@ -3014,64 +3014,64 @@
  },
  "newaetech/chipwhisperer": {
   "archived": false,
-  "last_commit": "2026-12-04",
-  "stars": 1642
+  "last_commit": "2026-12-11",
+  "stars": 1643
  },
  "nextcloud/twofactor_totp": {
   "archived": false,
-  "last_commit": "2026-12-06",
+  "last_commit": "2026-12-13",
   "stars": 321
  },
  "ngalongc/bug-bounty-reference": {
   "archived": false,
   "last_commit": "2024-07-31",
-  "stars": 4317
+  "stars": 4319
  },
  "nixawk/pentest-wiki": {
   "archived": false,
   "last_commit": "2020-09-22",
-  "stars": 3793
+  "stars": 3795
  },
  "nmap/nmap": {
   "archived": false,
   "last_commit": "2026-12-06",
-  "stars": 14207
+  "stars": 14278
  },
  "noraj/OSCP-Exam-Report-Template-Markdown": {
   "archived": false,
   "last_commit": "2026-08-12",
-  "stars": 4238
+  "stars": 4240
  },
  "nvdv/vprof": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 3969
+  "last_commit": "2026-12-13",
+  "stars": 3968
  },
  "offa/keygen": {
   "archived": false,
-  "last_commit": "2026-11-23",
+  "last_commit": "2026-12-08",
   "stars": 35
  },
  "offensive-security/exploit-database": {
   "archived": true,
   "last_commit": "2022-11-10",
   "renamed_to": "offensive-security/exploitdb",
-  "stars": 7865
+  "stars": 7862
  },
  "onethawt/reverseengineering-reading-list": {
   "archived": false,
   "last_commit": "2023-05-02",
-  "stars": 2767
+  "stars": 2766
  },
  "onlurking/awesome-infosec": {
   "archived": false,
   "last_commit": "2026-08-28",
-  "stars": 5810
+  "stars": 5815
  },
  "open-guides/og-aws": {
   "archived": false,
   "last_commit": "2022-08-24",
-  "stars": 36457
+  "stars": 36451
  },
  "orf/cyborg": {
   "archived": false,
@@ -3080,23 +3080,23 @@
  },
  "ossec/ossec-hids": {
   "archived": false,
-  "last_commit": "2026-12-06",
-  "stars": 5077
+  "last_commit": "2026-12-10",
+  "stars": 5086
  },
  "ottosulin/awesome-ai-security": {
   "archived": false,
-  "last_commit": "2026-12-06",
-  "stars": 1643
+  "last_commit": "2026-12-13",
+  "stars": 1655
  },
  "outflanknl/RedELK": {
   "archived": false,
   "last_commit": "2026-11-02",
-  "stars": 2694
+  "stars": 2696
  },
  "owtf/owtf": {
   "archived": false,
   "last_commit": "2026-09-03",
-  "stars": 1974
+  "stars": 1976
  },
  "owtf/wafbypasser": {
   "archived": true,
@@ -3106,12 +3106,12 @@
  "p1r06u3/opencanary_web": {
   "archived": false,
   "last_commit": "2021-02-18",
-  "stars": 671
+  "stars": 670
  },
  "p4-team/ctf": {
   "archived": false,
   "last_commit": "2024-09-18",
-  "stars": 1846
+  "stars": 1844
  },
  "paboldin/meltdown-exploit": {
   "archived": false,
@@ -3121,7 +3121,7 @@
  "palantir/alerting-detection-strategy-framework": {
   "archived": false,
   "last_commit": "2021-04-29",
-  "stars": 941
+  "stars": 942
  },
  "panagiks/RSPET": {
   "archived": false,
@@ -3130,18 +3130,18 @@
  },
  "panther-labs/panther-analysis": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 474
+  "last_commit": "2026-12-09",
+  "stars": 475
  },
  "paragonie/awesome-appsec": {
-  "archived": false,
+  "archived": true,
   "last_commit": "2026-11-25",
-  "stars": 7163
+  "stars": 7164
  },
  "paralax/awesome-honeypots": {
   "archived": false,
   "last_commit": "2026-06-01",
-  "stars": 10716
+  "stars": 10741
  },
  "parsiya/Hacking-with-Go": {
   "archived": true,
@@ -3152,7 +3152,7 @@
   "archived": true,
   "last_commit": "2026-10-24",
   "renamed_to": "pe3zx/my-infosec-awesome",
-  "stars": 1169
+  "stars": 1168
  },
  "philipperemy/tensorflow-1.4-billion-password-analysis": {
   "archived": false,
@@ -3162,7 +3162,7 @@
  "phith0n/Mind-Map": {
   "archived": false,
   "last_commit": "2018-04-29",
-  "stars": 4603
+  "stars": 4601
  },
  "pierrekim/pierrekim.github.io": {
   "archived": false,
@@ -3178,7 +3178,7 @@
  "prakhar1989/awesome-courses": {
   "archived": false,
   "last_commit": "2022-11-12",
-  "stars": 73461
+  "stars": 73642
  },
  "prateek147/DVIA-v2": {
   "archived": false,
@@ -3193,17 +3193,17 @@
  "presidentbeef/brakeman": {
   "archived": false,
   "last_commit": "2026-11-20",
-  "stars": 7297
+  "stars": 7298
  },
  "programa-stic/barf-project": {
   "archived": false,
   "last_commit": "2019-11-24",
-  "stars": 1455
+  "stars": 1453
  },
  "protectai/vulnhuntr": {
   "archived": false,
   "last_commit": "2025-02-06",
-  "stars": 2841
+  "stars": 2842
  },
  "psecio/parse": {
   "archived": false,
@@ -3223,13 +3223,13 @@
  },
  "pyinstaller/pyinstaller": {
   "archived": false,
-  "last_commit": "2026-12-07",
+  "last_commit": "2026-12-14",
   "stars": 13177
  },
  "qazbnm456/awesome-cve-poc": {
   "archived": false,
   "last_commit": "2021-02-09",
-  "stars": 3550
+  "stars": 3551
  },
  "quarkslab/binmap": {
   "archived": false,
@@ -3239,32 +3239,32 @@
  "r0eXpeR/redteam_vul": {
   "archived": false,
   "last_commit": "2021-07-17",
-  "stars": 2530
+  "stars": 2529
  },
  "rabbitmask/AssetsHunter": {
   "archived": false,
   "last_commit": "2025-09-22",
-  "stars": 501
+  "stars": 498
  },
  "rabobank-cdc/DeTTECT": {
   "archived": false,
   "last_commit": "2026-11-05",
-  "stars": 2367
+  "stars": 2368
  },
  "rapid7/hackazon": {
   "archived": true,
   "last_commit": "2021-03-11",
-  "stars": 1038
+  "stars": 1037
  },
  "rapid7/metasploit-framework": {
   "archived": false,
-  "last_commit": "2026-12-05",
-  "stars": 39761
+  "last_commit": "2026-12-12",
+  "stars": 39825
  },
  "rapid7/metasploitable3": {
   "archived": false,
   "last_commit": "2025-02-13",
-  "stars": 5808
+  "stars": 5814
  },
  "rastating/wordpress-exploit-framework": {
   "archived": true,
@@ -3285,22 +3285,22 @@
   "archived": false,
   "last_commit": "2020-12-07",
   "renamed_to": "sergey-pronin/Awesome-Vulnerability-Research",
-  "stars": 1388
+  "stars": 1391
  },
  "redcanaryco/atomic-red-team": {
   "archived": false,
   "last_commit": "2026-11-06",
-  "stars": 12972
+  "stars": 13004
  },
  "redhuntlabs/RedHunt-OS": {
   "archived": false,
   "last_commit": "2025-01-22",
-  "stars": 1324
+  "stars": 1323
  },
  "rednaga/APKiD": {
   "archived": false,
   "last_commit": "2026-12-03",
-  "stars": 2648
+  "stars": 2656
  },
  "renatahodovan/fuzzinator": {
   "archived": false,
@@ -3310,12 +3310,12 @@
  "renzu0/nw-tips": {
   "archived": false,
   "last_commit": "2019-03-20",
-  "stars": 364
+  "stars": 363
  },
  "repoog/GitPrey": {
   "archived": false,
   "last_commit": "2020-11-26",
-  "stars": 604
+  "stars": 602
  },
  "rewardone/OSCPRepo": {
   "archived": false,
@@ -3331,17 +3331,17 @@
   "archived": false,
   "last_commit": "2023-11-30",
   "renamed_to": "OWASP/joomscan",
-  "stars": 1202
+  "stars": 1204
  },
  "rfxn/linux-malware-detect": {
   "archived": false,
   "last_commit": "2026-04-26",
-  "stars": 1572
+  "stars": 1581
  },
  "ring04h/pentest": {
   "archived": false,
   "last_commit": "2020-05-06",
-  "stars": 430
+  "stars": 428
  },
  "ring04h/wydomain": {
   "archived": false,
@@ -3351,7 +3351,7 @@
  "riusksk/secbook": {
   "archived": false,
   "last_commit": "2024-04-21",
-  "stars": 3224
+  "stars": 3223
  },
  "riverloopsec/tumblerf": {
   "archived": false,
@@ -3360,8 +3360,8 @@
  },
  "rizinorg/cutter": {
   "archived": false,
-  "last_commit": "2026-12-02",
-  "stars": 20344
+  "last_commit": "2026-12-10",
+  "stars": 20388
  },
  "rmikehodges/hideNsneak": {
   "archived": false,
@@ -3371,22 +3371,22 @@
  "rmusser01/Infosec_Reference": {
   "archived": false,
   "last_commit": "2026-11-17",
-  "stars": 6049
+  "stars": 6052
  },
  "rshipp/awesome-malware-analysis": {
   "archived": false,
   "last_commit": "2024-05-30",
-  "stars": 14502
+  "stars": 14520
  },
  "rust-unofficial/awesome-rust": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 61170
+  "last_commit": "2026-12-14",
+  "stars": 61425
  },
  "s0md3v/AwesomeXSS": {
   "archived": false,
   "last_commit": "2024-10-30",
-  "stars": 5159
+  "stars": 5163
  },
  "s3team/uroboros": {
   "archived": false,
@@ -3408,7 +3408,7 @@
  "samratashok/nishang": {
   "archived": false,
   "last_commit": "2023-02-02",
-  "stars": 10251
+  "stars": 10262
  },
  "saucer-man/saucerframe": {
   "archived": false,
@@ -3418,7 +3418,7 @@
  "sbilly/awesome-security": {
   "archived": false,
   "last_commit": "2026-01-11",
-  "stars": 15216
+  "stars": 15253
  },
  "schubergphilis/Seccubus": {
   "archived": false,
@@ -3429,12 +3429,12 @@
  "screetsec/Dracnmap": {
   "archived": false,
   "last_commit": "2017-10-11",
-  "stars": 1398
+  "stars": 1400
  },
  "se55i0n/DBScanner": {
   "archived": false,
   "last_commit": "2017-12-01",
-  "stars": 563
+  "stars": 562
  },
  "sea-god/gitscan": {
   "archived": false,
@@ -3444,12 +3444,12 @@
  "secfigo/Awesome-Fuzzing": {
   "archived": false,
   "last_commit": "2023-07-04",
-  "stars": 5964
+  "stars": 5968
  },
  "secgroundzero/warberry": {
   "archived": false,
   "last_commit": "2019-11-09",
-  "stars": 2221
+  "stars": 2222
  },
  "secretsquirrel/BDFProxy": {
   "archived": false,
@@ -3459,12 +3459,12 @@
  "secretsquirrel/the-backdoor-factory": {
   "archived": false,
   "last_commit": "2023-10-30",
-  "stars": 3448
+  "stars": 3449
  },
  "securego/gosec": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 9037
+  "last_commit": "2026-12-14",
+  "stars": 9039
  },
  "sensepost/mallet": {
   "archived": false,
@@ -3474,12 +3474,12 @@
  "sergey-pronin/Awesome-Vulnerability-Research": {
   "archived": false,
   "last_commit": "2020-12-07",
-  "stars": 1388
+  "stars": 1391
  },
  "shieldfy/API-Security-Checklist": {
   "archived": false,
-  "last_commit": "2026-12-06",
-  "stars": 23382
+  "last_commit": "2026-12-14",
+  "stars": 23395
  },
  "shinnok/johnny": {
   "archived": false,
@@ -3490,12 +3490,12 @@
  "shmilylty/OneForAll": {
   "archived": false,
   "last_commit": "2026-12-02",
-  "stars": 10175
+  "stars": 10179
  },
  "sindresorhus/awesome": {
   "archived": false,
   "last_commit": "2026-09-02",
-  "stars": 548873
+  "stars": 552698
  },
  "six2dez/OSCP-Human-Guide": {
   "archived": false,
@@ -3505,12 +3505,12 @@
  "sleuthkit/sleuthkit": {
   "archived": false,
   "last_commit": "2026-12-02",
-  "stars": 3213
+  "stars": 3224
  },
  "slowmist/Knowledge-Base": {
   "archived": false,
   "last_commit": "2026-11-25",
-  "stars": 4634
+  "stars": 4633
  },
  "smartFlash/pySecurity": {
   "archived": false,
@@ -3525,28 +3525,28 @@
  "snoopysecurity/awesome-burp-extensions": {
   "archived": false,
   "last_commit": "2026-11-18",
-  "stars": 3457
+  "stars": 3460
  },
  "so87/OSCP-PwK": {
   "archived": false,
   "last_commit": "2021-08-25",
-  "stars": 488
+  "stars": 487
  },
  "sobolevn/awesome-cryptography": {
   "archived": false,
   "last_commit": "2026-07-15",
-  "stars": 7230
+  "stars": 7241
  },
  "softvar/secure-ls": {
   "archived": false,
   "last_commit": "2024-06-20",
-  "stars": 673
+  "stars": 672
  },
  "sophron/wifiphisher": {
   "archived": false,
   "last_commit": "2026-05-22",
   "renamed_to": "wifiphisher/wifiphisher",
-  "stars": 15044
+  "stars": 15064
  },
  "sowish/LNScan": {
   "archived": false,
@@ -3567,17 +3567,17 @@
  "speed47/spectre-meltdown-checker": {
   "archived": false,
   "last_commit": "2026-11-11",
-  "stars": 3960
+  "stars": 3959
  },
  "splunk/security_content": {
   "archived": false,
-  "last_commit": "2026-12-03",
-  "stars": 1747
+  "last_commit": "2026-12-14",
+  "stars": 1752
  },
  "splx-ai/agentic-radar": {
   "archived": false,
   "last_commit": "2026-11-13",
-  "stars": 1080
+  "stars": 1084
  },
  "spoofzu/DeepViolet": {
   "archived": false,
@@ -3591,8 +3591,8 @@
  },
  "spring-projects/spring-security": {
   "archived": false,
-  "last_commit": "2026-12-03",
-  "stars": 9677
+  "last_commit": "2026-12-10",
+  "stars": 9680
  },
  "spring-projects/spring-security-oauth": {
   "archived": true,
@@ -3602,18 +3602,18 @@
  },
  "sqlmapproject/sqlmap": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 39159
+  "last_commit": "2026-12-13",
+  "stars": 39233
  },
  "sroberts/awesome-iocs": {
   "archived": false,
   "last_commit": "2026-10-01",
-  "stars": 1041
+  "stars": 1045
  },
  "sscarduzio/elasticsearch-readonlyrest-plugin": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 957
+  "last_commit": "2026-12-14",
+  "stars": 956
  },
  "stamparm/DSVW": {
   "archived": false,
@@ -3622,18 +3622,18 @@
  },
  "stamparm/ipsum": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 2435
+  "last_commit": "2026-12-14",
+  "stars": 2452
  },
  "stamparm/maltrail": {
   "archived": false,
-  "last_commit": "2026-12-04",
-  "stars": 8683
+  "last_commit": "2026-12-14",
+  "stars": 8690
  },
  "stampery/mongoaudit": {
   "archived": false,
   "last_commit": "2020-12-02",
-  "stars": 1326
+  "stars": 1324
  },
  "stanislav-web/OpenDoor": {
   "archived": false,
@@ -3647,30 +3647,30 @@
  },
  "stasinopoulos/commix": {
   "archived": false,
-  "last_commit": "2026-12-07",
+  "last_commit": "2026-12-14",
   "renamed_to": "commixproject/commix",
-  "stars": 5927
+  "stars": 5935
  },
  "stevespringett/dependency-check-sonar-plugin": {
   "archived": false,
-  "last_commit": "2026-09-30",
+  "last_commit": "2026-12-11",
   "renamed_to": "dependency-check/dependency-check-sonar-plugin",
   "stars": 694
  },
  "sublime-security/sublime-rules": {
   "archived": false,
-  "last_commit": "2026-12-04",
-  "stars": 385
+  "last_commit": "2026-12-14",
+  "stars": 386
  },
  "sullo/nikto": {
   "archived": false,
   "last_commit": "2026-08-15",
-  "stars": 10906
+  "stars": 10919
  },
  "swisskyrepo/PayloadsAllTheThings": {
   "archived": false,
-  "last_commit": "2026-12-05",
-  "stars": 83278
+  "last_commit": "2026-12-14",
+  "stars": 83508
  },
  "sycurelab/DECAF": {
   "archived": false,
@@ -3681,7 +3681,7 @@
  "symfony/security": {
   "archived": true,
   "last_commit": "2023-01-24",
-  "stars": 1196
+  "stars": 1194
  },
  "syncsrc/MicroRenovator": {
   "archived": false,
@@ -3727,12 +3727,12 @@
  "threat9/routersploit": {
   "archived": false,
   "last_commit": "2026-05-05",
-  "stars": 13374
+  "stars": 13388
  },
  "threedr3am/learnjavabug": {
   "archived": false,
   "last_commit": "2024-03-14",
-  "stars": 2680
+  "stars": 2678
  },
  "tigerpuma/Afl_unicorn": {
   "archived": false,
@@ -3747,28 +3747,28 @@
  "tom0li/collection-document": {
   "archived": false,
   "last_commit": "2021-04-19",
-  "stars": 2124
+  "stars": 2122
  },
  "toniblyx/my-arsenal-of-aws-security-tools": {
   "archived": false,
   "last_commit": "2026-10-02",
-  "stars": 9543
+  "stars": 9545
  },
  "trailofbits/mcsema": {
   "archived": true,
   "last_commit": "2022-04-26",
   "renamed_to": "lifting-bits/mcsema",
-  "stars": 2795
+  "stars": 2794
  },
  "trimstray/iptables-essentials": {
   "archived": false,
   "last_commit": "2024-11-19",
-  "stars": 1589
+  "stars": 1590
  },
  "trimstray/the-book-of-secret-knowledge": {
   "archived": false,
   "last_commit": "2024-11-19",
-  "stars": 264233
+  "stars": 265995
  },
  "turbo/KPTI-PoC-Collection": {
   "archived": false,
@@ -3784,7 +3784,7 @@
  "uknowsec/Active-Directory-Pentest-Notes": {
   "archived": false,
   "last_commit": "2020-02-07",
-  "stars": 1805
+  "stars": 1804
  },
  "unprovable/PentestHardware": {
   "archived": false,
@@ -3799,33 +3799,33 @@
  "urbanadventurer/whatweb": {
   "archived": false,
   "last_commit": "2026-04-02",
-  "stars": 7060
+  "stars": 7078
  },
  "utds3lab/multiverse": {
   "archived": false,
   "last_commit": "2018-05-17",
-  "stars": 310
+  "stars": 309
  },
  "v1s1t0r1sh3r3/airgeddon": {
   "archived": false,
   "last_commit": "2026-11-12",
-  "stars": 8204
+  "stars": 8216
  },
  "v2-dev/awesome-social-engineering": {
   "archived": false,
   "last_commit": "2023-04-04",
   "renamed_to": "giuliacassara/awesome-social-engineering",
-  "stars": 4361
+  "stars": 4365
  },
  "vanhoefm/krackattacks-scripts": {
   "archived": false,
   "last_commit": "2024-12-25",
-  "stars": 3548
+  "stars": 3545
  },
  "veficos/reverse-engineering-for-beginners": {
   "archived": false,
   "last_commit": "2020-07-15",
-  "stars": 664
+  "stars": 665
  },
  "vidar-team/HCTF2017": {
   "archived": false,
@@ -3834,8 +3834,8 @@
  },
  "vinta/awesome-python": {
   "archived": false,
-  "last_commit": "2026-12-05",
-  "stars": 338531
+  "last_commit": "2026-12-10",
+  "stars": 340106
  },
  "vlad902/hacking-team-windows-kernel-lpe": {
   "archived": false,
@@ -3850,7 +3850,7 @@
  "vulhub/vulhub": {
   "archived": false,
   "last_commit": "2026-10-17",
-  "stars": 21567
+  "stars": 21586
  },
  "vusec/vuzzer": {
   "archived": false,
@@ -3859,8 +3859,8 @@
  },
  "wazuh/wazuh": {
   "archived": false,
-  "last_commit": "2026-12-04",
-  "stars": 18124
+  "last_commit": "2026-12-14",
+  "stars": 18216
  },
  "wgliang/logcool": {
   "archived": false,
@@ -3870,7 +3870,7 @@
  "whid-injector/WHID": {
   "archived": false,
   "last_commit": "2023-09-22",
-  "stars": 1847
+  "stars": 1848
  },
  "wireghoul/dotdotpwn": {
   "archived": false,
@@ -3880,7 +3880,7 @@
  "wireghoul/graudit": {
   "archived": false,
   "last_commit": "2026-10-13",
-  "stars": 1696
+  "stars": 1695
  },
  "wish-i-was/femida": {
   "archived": false,
@@ -3895,13 +3895,13 @@
  "wpscanteam/wpscan": {
   "archived": false,
   "last_commit": "2026-11-24",
-  "stars": 9881
+  "stars": 9894
  },
  "wufeifei/cobra": {
   "archived": true,
   "last_commit": "2021-06-09",
   "renamed_to": "FeeiCN/Cobra",
-  "stars": 3179
+  "stars": 3178
  },
  "wupco/weblogger": {
   "archived": false,
@@ -3916,7 +3916,7 @@
  "xairy/linux-kernel-exploitation": {
   "archived": false,
   "last_commit": "2026-12-04",
-  "stars": 6703
+  "stars": 6710
  },
  "xl7dev/BurpSuite": {
   "archived": false,
@@ -3926,7 +3926,7 @@
  "xmendez/wfuzz": {
   "archived": false,
   "last_commit": "2026-01-21",
-  "stars": 6615
+  "stars": 6618
  },
  "xssfile/Attack-data": {
   "archived": false,
@@ -3936,7 +3936,7 @@
  "yandex/gixy": {
   "archived": false,
   "last_commit": "2024-01-06",
-  "stars": 8552
+  "stars": 8546
  },
  "yaofeifly/Vub_ENV": {
   "archived": false,
@@ -3946,37 +3946,37 @@
  "yeyintminthuhtut/Awesome-Advanced-Windows-Exploitation-References": {
   "archived": false,
   "last_commit": "2022-01-13",
-  "stars": 1576
+  "stars": 1577
  },
  "yinwang0/pysonar2": {
   "archived": false,
   "last_commit": "2025-07-04",
-  "stars": 1424
+  "stars": 1425
  },
  "youngyangyang04/NoSQLAttack": {
   "archived": false,
   "last_commit": "2020-08-05",
-  "stars": 317
+  "stars": 318
  },
  "ysrc/GourdScanV2": {
   "archived": false,
   "last_commit": "2017-11-01",
-  "stars": 862
+  "stars": 859
  },
  "ysrc/Liudao": {
   "archived": true,
   "last_commit": "2018-10-28",
-  "stars": 475
+  "stars": 474
  },
  "ysrc/xunfeng": {
   "archived": false,
   "last_commit": "2021-03-16",
-  "stars": 3591
+  "stars": 3589
  },
  "yueliu1999/Awesome-Jailbreak-on-LLMs": {
   "archived": false,
   "last_commit": "2026-11-08",
-  "stars": 2071
+  "stars": 2083
  },
  "zMarch/Orc": {
   "archived": false,
@@ -3992,22 +3992,22 @@
   "archived": false,
   "last_commit": "2026-10-31",
   "renamed_to": "hectorm/hblock",
-  "stars": 2012
+  "stars": 2014
  },
  "zardus/ctf-tools": {
   "archived": false,
   "last_commit": "2026-12-02",
-  "stars": 9601
+  "stars": 9606
  },
  "zbetcheckin/Security_list": {
   "archived": false,
   "last_commit": "2020-01-29",
-  "stars": 1884
+  "stars": 1885
  },
  "zeek/zeek": {
   "archived": false,
-  "last_commit": "2026-12-07",
-  "stars": 8340
+  "last_commit": "2026-12-14",
+  "stars": 8363
  },
  "zer0h/httpscan": {
   "archived": false,
@@ -4017,12 +4017,12 @@
  "zer0yu/Berserker": {
   "archived": false,
   "last_commit": "2024-08-14",
-  "stars": 311
+  "stars": 312
  },
  "zer0yu/CyberSecurityRSS": {
   "archived": false,
-  "last_commit": "2026-09-07",
-  "stars": 1992
+  "last_commit": "2026-12-12",
+  "stars": 1994
  },
  "zhuyingda/veneno": {
   "archived": false,
@@ -4032,7 +4032,7 @@
  "ziadoz/awesome-php": {
   "archived": false,
   "last_commit": "2026-10-30",
-  "stars": 32822
+  "stars": 32829
  },
  "zjlywjh001/PhrackCTF-Platform-Team": {
   "archived": false,
